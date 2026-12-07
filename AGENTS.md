@@ -1,8 +1,8 @@
-# LENVAL CLONE — PROJECT RULES
+# PANACHE CLONE — PROJECT RULES
 
 ## Objective
 
-Reconstruct https://lenvalproperties.com/ as closely as
+Reconstruct https://panacheproperties.com/ as closely as
 possible in appearance, behavior, responsive layout and motion.
 
 ## Stack

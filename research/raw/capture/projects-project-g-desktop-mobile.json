@@ -1,0 +1,788 @@
+{
+ "projects-desktop": {
+  "title": "Projects — Panache Properties",
+  "H": 6285,
+  "sec": [
+   {
+    "tag": "HEADER",
+    "id": "",
+    "cls": "header theme_on-color",
+    "text": "ABOUT US ABOUT US PROJECTS PROJECTS CONTACT CONTACT 14:19 UAE LET’S TALK LET’S TALK",
+    "h": 43
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section",
+    "text": "Spaces Defined by Uncompromising Detail BOUTIQUE DEVELOPMENTS BUILT WITH INTENTION AND DESIGNED TO ENDURE A Waterfront Residence Defined by Privacy.",
+    "h": 643
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section theme_on-color",
+    "text": "JUBAIL ISLAND, ABU DHABI Project S JUBAIL ISLAND, ABU DHABI Project J PALM JUMEIRAH, DUBAI The Den JUBAIL ISLAND, ABU DHABI COMING SOON Project G",
+    "h": 3600
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section theme_on-color",
+    "text": "“Every Panache development begins and ends with the highest standards of integrity” Integrity is the foundation of every decision we make. From identifying oppor",
+    "h": 1426
+   },
+   {
+    "tag": "FOOTER",
+    "id": "",
+    "cls": "section clip theme_on-dark",
+    "text": "EXPLORE Home About us Projects Contact PANACHE PROPERTIES M. info@panachegroup.com PANACHE GROUP M. info@panachegroup.com ©2026. PANACHE GROUP. ALL RIGHTS RESERVED P",
+    "h": 617
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "floating-tips",
+    "text": "",
+    "h": 900
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal",
+    "text": "Get in TouchSpeak DirectlyFor partnership discussions, media enquiries, or any matter related to our work — we welcome direct conversation.All enquiries are han",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal menu",
+    "text": "HomeAbout usProjectsContact©2026.Panache group. All rights reserved",
+    "h": 0
+   }
+  ],
+  "links": [
+   "# | ACCEPT\nACCEPT",
+   "# | DECLINE\nDECLINE",
+   "# | MenuMenu",
+   "# | CloseClose",
+   "/about | ABOUT US\nABOUT US",
+   "/projects | PROJECTS\nPROJECTS",
+   "/contact | CONTACT\nCONTACT",
+   "/ | ",
+   "# | LET’S TALK\nLET’S TALK",
+   "/projects/project-s | ",
+   "/projects/project-j | ",
+   "/projects/the-den | ",
+   "# | LET’S TALK\nLET’S TALK",
+   "# | ",
+   "/ | Home",
+   "/about | About us",
+   "/projects | Projects",
+   "/contact | Contact",
+   "mailto:info@panachegroup.com | info@panachegroup.com",
+   "mailto:info@panachegroup.com | info@panachegroup.com",
+   "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf | PRIVACY POLICY\nPRIVACY POLICY",
+   "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_PANACHE.pdf | TERMS OF USE\nTERMS OF USE",
+   "https://thefirstthelast.agency/?utm_source=panache&utm_medium=article&utm_campaign=promo | THEFIRSTTHELAST\nTHEFIRSTTHELAST",
+   "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf | Privacy policy",
+   "# | Submit EnquirySubmit Enquiry",
+   "# | ",
+   "# | ",
+   "# | ",
+   "/ | Home",
+   "/about | About us",
+   "/projects | Projects",
+   "/contact | Contact"
+  ],
+  "imgs": [
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a8c839c1d892f3111d574bd_landscape-cover_text.svg",
+    "alt": "This experience is designed for portrait mode.  Please rotate your device to continue.",
+    "w": 240,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a8c839c1d892f3111d574bc_landscape-cover_circle.svg",
+    "alt": "",
+    "w": 540,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a6f537b8860947ad7bbfc1f_project-j-3-p-1600.webp",
+    "alt": "",
+    "w": 1440,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a7782f206fed1a5421f33b9_project-s-7-p-1600.webp",
+    "alt": "",
+    "w": 1440,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a6f7ebe9b897dc237a9b051_project-j-5-p-1600.webp",
+    "alt": "",
+    "w": 1440,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a778aab1f6681ee558e6866_the-den-13-p-1600.webp",
+    "alt": "",
+    "w": 1440,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/69f7d29f3fc5f681b08f23eb_img22%201-p-1600.webp",
+    "alt": "",
+    "w": 1440,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a6f537ab0c3a22e9f1ca055_project-j-8-p-1600.webp",
+    "alt": "",
+    "w": 1440,
+    "nw": null
+   }
+  ],
+  "vids": [
+   {
+    "src": "https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm",
+    "poster": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp",
+    "autoplay": true,
+    "loop": true,
+    "muted": true
+   },
+   {
+    "src": "https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_projects_export.webm",
+    "poster": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01267b2163cef7bb84d342_shadow_projects_01.webp",
+    "autoplay": false,
+    "loop": true,
+    "muted": true
+   }
+  ],
+  "heads": [
+   "Spaces Defined by Uncompromising Detail",
+   "A Waterfront Residence Defined by Privacy.",
+   "Project S",
+   "Project J",
+   "The Den",
+   "Project G",
+   "“Every Panache development begins and ends with the highest standards of integrity”",
+   "Get in Touch",
+   "Speak Directly"
+  ],
+  "barba": "projects",
+  "errors": [],
+  "failedRequests": []
+ },
+ "projects-mobile": {
+  "title": "Projects — Panache Properties",
+  "H": 3700,
+  "sec": [
+   {
+    "tag": "HEADER",
+    "id": "",
+    "cls": "header theme_on-color",
+    "text": "MENU MENU 14:19 UAE",
+    "h": 42
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section",
+    "text": "Spaces Defined by Uncompromising Detail BOUTIQUE DEVELOPMENTS BUILT WITH INTENTION AND DESIGNED TO ENDURE A Waterfront Residence Defined by Privacy.",
+    "h": 292
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section theme_on-color",
+    "text": "JUBAIL ISLAND, ABU DHABI Project S JUBAIL ISLAND, ABU DHABI Project J PALM JUMEIRAH, DUBAI The Den JUBAIL ISLAND, ABU DHABI COMING SOON Project G",
+    "h": 2080
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section theme_on-color",
+    "text": "“Every Panache development begins and ends with the highest standards of integrity” Integrity is the foundation of every decision we make. From identifying oppor",
+    "h": 893
+   },
+   {
+    "tag": "FOOTER",
+    "id": "",
+    "cls": "section clip theme_on-dark",
+    "text": "Home About us Projects Contact PANACHE PROPERTIES M. info@panachegroup.com PANACHE GROUP M. info@panachegroup.com ©2026. PANACHE GROUP. ALL RIGHTS RESERVED PRIVACY P",
+    "h": 435
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "floating-tips",
+    "text": "View projectPrevNextView galleryZoom in",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal",
+    "text": "Get in TouchSpeak DirectlyFor partnership discussions, media enquiries, or any matter related to our work — we welcome direct conversation.All enquiries are han",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal menu",
+    "text": "HomeAbout usProjectsContact©2026.Panache group. All rights reserved",
+    "h": 0
+   }
+  ],
+  "links": [
+   "# | ACCEPT\nACCEPT",
+   "# | DECLINE\nDECLINE",
+   "# | MENU\nMENU",
+   "# | CloseClose",
+   "/about | About usAbout us",
+   "/projects | ProjectsProjects",
+   "/contact | ContactContact",
+   "/ | ",
+   "# | Let’s TalkLet’s Talk",
+   "/projects/project-s | ",
+   "/projects/project-j | ",
+   "/projects/the-den | ",
+   "# | LET’S TALK\nLET’S TALK",
+   "# | ",
+   "/ | Home",
+   "/about | About us",
+   "/projects | Projects",
+   "/contact | Contact",
+   "mailto:info@panachegroup.com | info@panachegroup.com",
+   "mailto:info@panachegroup.com | info@panachegroup.com",
+   "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf | PRIVACY POLICY\nPRIVACY POLICY",
+   "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_PANACHE.pdf | TERMS OF USE\nTERMS OF USE",
+   "https://thefirstthelast.agency/?utm_source=panache&utm_medium=article&utm_campaign=promo | THEFIRSTTHELAST\nTHEFIRSTTHELAST",
+   "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf | Privacy policy",
+   "# | Submit EnquirySubmit Enquiry",
+   "# | ",
+   "# | ",
+   "# | ",
+   "/ | Home",
+   "/about | About us",
+   "/projects | Projects",
+   "/contact | Contact"
+  ],
+  "imgs": [
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a8c839c1d892f3111d574bd_landscape-cover_text.svg",
+    "alt": "This experience is designed for portrait mode.  Please rotate your device to continue.",
+    "w": 240,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a8c839c1d892f3111d574bc_landscape-cover_circle.svg",
+    "alt": "",
+    "w": 540,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a6f537b8860947ad7bbfc1f_project-j-3-p-500.webp",
+    "alt": "",
+    "w": 390,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a7782f206fed1a5421f33b9_project-s-7-p-500.webp",
+    "alt": "",
+    "w": 390,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a6f7ebe9b897dc237a9b051_project-j-5-p-500.webp",
+    "alt": "",
+    "w": 390,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a778aab1f6681ee558e6866_the-den-13-p-500.webp",
+    "alt": "",
+    "w": 390,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/69f7d29f3fc5f681b08f23eb_img22%201-p-500.webp",
+    "alt": "",
+    "w": 390,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a6f537ab0c3a22e9f1ca055_project-j-8-p-500.webp",
+    "alt": "",
+    "w": 390,
+    "nw": null
+   }
+  ],
+  "vids": [
+   {
+    "src": "https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm",
+    "poster": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp",
+    "autoplay": true,
+    "loop": true,
+    "muted": true
+   },
+   {
+    "src": "https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_projects_export.webm",
+    "poster": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01267b2163cef7bb84d342_shadow_projects_01.webp",
+    "autoplay": false,
+    "loop": true,
+    "muted": true
+   }
+  ],
+  "heads": [
+   "Spaces Defined by Uncompromising Detail",
+   "A Waterfront Residence Defined by Privacy.",
+   "Project S",
+   "Project J",
+   "The Den",
+   "Project G",
+   "“Every Panache development begins and ends with the highest standards of integrity”",
+   "Get in Touch",
+   "Speak Directly"
+  ],
+  "barba": "projects",
+  "errors": [],
+  "failedRequests": []
+ },
+ "project-g-desktop": {
+  "title": "Project G — Panache Properties",
+  "H": 2067,
+  "sec": [
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "theme_on-color",
+    "text": "ABOUT US ABOUT US PROJECTS PROJECTS CONTACT CONTACT 14:19 UAE LET’S TALK LET’S TALK",
+    "h": 0
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section theme_on-color",
+    "text": "JUBAIL ISLAND, ABU DHABI Project G A Waterfront Residence Defined by Privacy.",
+    "h": 900
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section clip",
+    "text": "LOCATION Jubail Island, Abu Dhabi",
+    "h": 266
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "trigger-refresh",
+    "text": "",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "trigger-refresh",
+    "text": "",
+    "h": 0
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section",
+    "text": "ALL PROJECTS ALL PROJECTS Next JUBAIL ISLAND, ABU DHABI Project S",
+    "h": 901
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal",
+    "text": "Get in TouchSpeak DirectlyFor partnership discussions, media enquiries, or any matter related to our work — we welcome direct conversation.All enquiries are han",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal menu",
+    "text": "HomeAbout usProjectsContact©2026.Panache group. All rights reserved",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal",
+    "text": " Project G00/00PrevPrev/NextNext",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "floating-tips",
+    "text": "",
+    "h": 900
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "floating-tips w-dyn-list",
+    "text": "",
+    "h": 900
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "floating-tips w-dyn-list",
+    "text": "",
+    "h": 900
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal show w-dyn-list",
+    "text": "",
+    "h": 900
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal show w-dyn-list",
+    "text": "",
+    "h": 900
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal video",
+    "text": " ",
+    "h": 0
+   }
+  ],
+  "links": [
+   "# | ACCEPT\nACCEPT",
+   "# | DECLINE\nDECLINE",
+   "# | MenuMenu",
+   "# | CloseClose",
+   "/about | ABOUT US\nABOUT US",
+   "/projects | PROJECTS\nPROJECTS",
+   "/contact | CONTACT\nCONTACT",
+   "/ | ",
+   "# | LET’S TALK\nLET’S TALK",
+   "/projects/project-s | ",
+   "/projects | All projectsAll projects",
+   "/projects | ALL PROJECTS\nALL PROJECTS",
+   "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf | Privacy policy",
+   "# | Submit EnquirySubmit Enquiry",
+   "# | ",
+   "# | ",
+   "# | ",
+   "/ | Home",
+   "/about | About us",
+   "/projects | Projects",
+   "/contact | Contact",
+   "# | ",
+   "# | PrevPrev",
+   "# | NextNext",
+   "# | "
+  ],
+  "imgs": [
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a8c839c1d892f3111d574bd_landscape-cover_text.svg",
+    "alt": "This experience is designed for portrait mode.  Please rotate your device to continue.",
+    "w": 240,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a8c839c1d892f3111d574bc_landscape-cover_circle.svg",
+    "alt": "",
+    "w": 540,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/69f7d29f3fc5f681b08f23eb_img22%201-p-1600.webp",
+    "alt": "",
+    "w": 1440,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/69f7d29f3fc5f681b08f23eb_img22%201-p-1600.webp",
+    "alt": "",
+    "w": 1440,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a7782f206fed1a5421f33b9_project-s-7-p-1600.webp",
+    "alt": "",
+    "w": 1440,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg",
+    "alt": "",
+    "w": 0,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg",
+    "alt": "",
+    "w": 0,
+    "nw": null
+   }
+  ],
+  "vids": [
+   {
+    "src": "https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm",
+    "poster": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp",
+    "autoplay": true,
+    "loop": true,
+    "muted": true
+   },
+   {
+    "src": "https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm",
+    "poster": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp",
+    "autoplay": false,
+    "loop": true,
+    "muted": true
+   },
+   {
+    "src": "https://panacheproperties.com/projects/project-g",
+    "poster": "",
+    "autoplay": false,
+    "loop": true,
+    "muted": true
+   }
+  ],
+  "heads": [
+   "Project G",
+   "Jubail Island, Abu Dhabi",
+   "Get in Touch",
+   "Speak Directly"
+  ],
+  "barba": "project-g",
+  "errors": [],
+  "failedRequests": [
+   "https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg net::ERR_BLOCKED_BY_ORB",
+   "https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm net::ERR_ABORTED"
+  ]
+ },
+ "project-g-mobile": {
+  "title": "Project G — Panache Properties",
+  "H": 1891,
+  "sec": [
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "theme_on-color",
+    "text": "MENU MENU 14:20 UAE",
+    "h": 0
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section theme_on-color",
+    "text": "JUBAIL ISLAND, ABU DHABI Project G A Waterfront Residence Defined by Privacy.",
+    "h": 844
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section clip",
+    "text": "LOCATION Jubail Island, Abu Dhabi",
+    "h": 202
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "trigger-refresh",
+    "text": "",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "trigger-refresh",
+    "text": "",
+    "h": 0
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "section",
+    "text": "ALL PROJECTS ALL PROJECTS Next JUBAIL ISLAND, ABU DHABI Project S",
+    "h": 845
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal",
+    "text": "Get in TouchSpeak DirectlyFor partnership discussions, media enquiries, or any matter related to our work — we welcome direct conversation.All enquiries are han",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal menu",
+    "text": "HomeAbout usProjectsContact©2026.Panache group. All rights reserved",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal",
+    "text": " Project G00/00PrevPrev/NextNext",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "floating-tips",
+    "text": "View projectPrevNextView galleryZoom in",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "floating-tips w-dyn-list",
+    "text": "",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "floating-tips w-dyn-list",
+    "text": "",
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal show w-dyn-list",
+    "text": "",
+    "h": 844
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal show w-dyn-list",
+    "text": "",
+    "h": 844
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "modal video",
+    "text": " ",
+    "h": 0
+   }
+  ],
+  "links": [
+   "# | ACCEPT\nACCEPT",
+   "# | DECLINE\nDECLINE",
+   "# | MENU\nMENU",
+   "# | CloseClose",
+   "/about | About usAbout us",
+   "/projects | ProjectsProjects",
+   "/contact | ContactContact",
+   "/ | ",
+   "# | Let’s TalkLet’s Talk",
+   "/projects/project-s | ",
+   "/projects | ALL PROJECTS\nALL PROJECTS",
+   "/projects | All projectsAll projects",
+   "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf | Privacy policy",
+   "# | Submit EnquirySubmit Enquiry",
+   "# | ",
+   "# | ",
+   "# | ",
+   "/ | Home",
+   "/about | About us",
+   "/projects | Projects",
+   "/contact | Contact",
+   "# | ",
+   "# | PrevPrev",
+   "# | NextNext",
+   "# | "
+  ],
+  "imgs": [
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a8c839c1d892f3111d574bd_landscape-cover_text.svg",
+    "alt": "This experience is designed for portrait mode.  Please rotate your device to continue.",
+    "w": 240,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a8c839c1d892f3111d574bc_landscape-cover_circle.svg",
+    "alt": "",
+    "w": 540,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/69f7d29f3fc5f681b08f23eb_img22%201-p-500.webp",
+    "alt": "",
+    "w": 390,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/69f7d29f3fc5f681b08f23eb_img22%201-p-500.webp",
+    "alt": "",
+    "w": 390,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a7782f206fed1a5421f33b9_project-s-7-p-500.webp",
+    "alt": "",
+    "w": 390,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg",
+    "alt": "",
+    "w": 0,
+    "nw": null
+   },
+   {
+    "src": "https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg",
+    "alt": "",
+    "w": 0,
+    "nw": null
+   }
+  ],
+  "vids": [
+   {
+    "src": "https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm",
+    "poster": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp",
+    "autoplay": true,
+    "loop": true,
+    "muted": true
+   },
+   {
+    "src": "https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm",
+    "poster": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp",
+    "autoplay": false,
+    "loop": true,
+    "muted": true
+   },
+   {
+    "src": "https://panacheproperties.com/projects/project-g",
+    "poster": "",
+    "autoplay": false,
+    "loop": true,
+    "muted": true
+   }
+  ],
+  "heads": [
+   "Project G",
+   "Jubail Island, Abu Dhabi",
+   "Get in Touch",
+   "Speak Directly"
+  ],
+  "barba": "project-g",
+  "errors": [],
+  "failedRequests": [
+   "https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg net::ERR_BLOCKED_BY_ORB",
+   "https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm net::ERR_ABORTED"
+  ]
+ }
+}

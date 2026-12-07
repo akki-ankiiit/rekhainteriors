@@ -1,0 +1,239 @@
+[
+  {
+    "test": "desktop / reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 13202,
+      "splitWords": 43
+    }
+  },
+  {
+    "test": "desktop /about reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 6668,
+      "splitWords": 31
+    }
+  },
+  {
+    "test": "desktop /projects reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 6285,
+      "splitWords": 25
+    }
+  },
+  {
+    "test": "desktop /contact reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 1517,
+      "splitWords": 9
+    }
+  },
+  {
+    "test": "desktop /projects/project-j reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 13790,
+      "splitWords": 26
+    }
+  },
+  {
+    "test": "desktop /projects/project-j gallery prev/next/wrap/zoom/Escape",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "desktop /projects/project-s reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 14218,
+      "splitWords": 26
+    }
+  },
+  {
+    "test": "desktop /projects/project-s gallery prev/next/wrap/zoom/Escape",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "desktop /projects/the-den reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 10139,
+      "splitWords": 13
+    }
+  },
+  {
+    "test": "desktop /projects/the-den gallery prev/next/wrap/zoom/Escape",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "desktop route leave/menu navigation/back",
+    "status": "pass",
+    "detail": {
+      "outgoingTransform": "matrix(0.9779, 0, 0, 0.9779, 0, 0)"
+    }
+  },
+  {
+    "test": "desktop header -200%/upward reveal",
+    "status": "pass",
+    "detail": {
+      "hidden": {
+        "y": -86.375,
+        "h": 43
+      },
+      "shownY": 0
+    }
+  },
+  {
+    "test": "desktop runtime reduced-motion change",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "desktop no uncaught JavaScript errors",
+    "status": "pass",
+    "detail": {
+      "errors": []
+    }
+  },
+  {
+    "test": "mobile / reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 7603,
+      "splitWords": 43
+    }
+  },
+  {
+    "test": "mobile / menu open/Escape/unlock",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile /about reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 3764,
+      "splitWords": 31
+    }
+  },
+  {
+    "test": "mobile /about menu open/Escape/unlock",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile /projects reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 3700,
+      "splitWords": 25
+    }
+  },
+  {
+    "test": "mobile /projects menu open/Escape/unlock",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile /contact reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 1279,
+      "splitWords": 9
+    }
+  },
+  {
+    "test": "mobile /contact menu open/Escape/unlock",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile /projects/project-j reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 10366,
+      "splitWords": 26
+    }
+  },
+  {
+    "test": "mobile /projects/project-j menu open/Escape/unlock",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile /projects/project-j gallery prev/next/wrap/zoom/Escape",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile /projects/project-s reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 10342,
+      "splitWords": 26
+    }
+  },
+  {
+    "test": "mobile /projects/project-s menu open/Escape/unlock",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile /projects/project-s gallery prev/next/wrap/zoom/Escape",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile /projects/the-den reveal/scroll/screenshots",
+    "status": "pass",
+    "detail": {
+      "height": 6525,
+      "splitWords": 13
+    }
+  },
+  {
+    "test": "mobile /projects/the-den menu open/Escape/unlock",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile /projects/the-den gallery prev/next/wrap/zoom/Escape",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile route leave/menu navigation/back",
+    "status": "pass",
+    "detail": {
+      "outgoingTransform": "matrix(0.9782, 0, 0, 0.9782, 0, 0)"
+    }
+  },
+  {
+    "test": "mobile header -200%/upward reveal",
+    "status": "pass",
+    "detail": {
+      "hidden": {
+        "y": -83.5625,
+        "h": 42
+      },
+      "shownY": 0
+    }
+  },
+  {
+    "test": "mobile runtime reduced-motion change",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile no uncaught JavaScript errors",
+    "status": "pass",
+    "detail": {
+      "errors": []
+    }
+  }
+]

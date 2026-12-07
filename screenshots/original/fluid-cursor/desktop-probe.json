@@ -1,0 +1,337 @@
+{
+  "contexts": [
+    {
+      "canvas": "fluid-cur",
+      "type": "webgl2",
+      "attributes": {
+        "alpha": true,
+        "depth": true,
+        "stencil": true,
+        "antialias": false,
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "powerPreference": "default",
+        "failIfMajorPerformanceCaveat": false
+      },
+      "actual": {
+        "alpha": true,
+        "antialias": false,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": true,
+        "xrCompatible": false
+      },
+      "renderer": "WebKit WebGL"
+    }
+  ],
+  "shaders": [
+    {
+      "type": 35633,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n    precision highp float;\n    in vec3 position;\n    uniform vec2 texelSize;\n    out vec2 vUv;\n    out vec2 vL;\n    out vec2 vR;\n    out vec2 vT;\n    out vec2 vB;\n    void main() {\n      vUv = position.xy * 0.5 + 0.5;\n      vL = vUv - vec2(texelSize.x, 0.0);\n      vR = vUv + vec2(texelSize.x, 0.0);\n      vT = vUv + vec2(0.0, texelSize.y);\n      vB = vUv - vec2(0.0, texelSize.y);\n      gl_Position = vec4(position.xy, 0.0, 1.0);\n    }\n  "
+    },
+    {
+      "type": 35632,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n      precision highp float;\n      precision highp sampler2D;\n      uniform vec2 texelSize;\n      in vec2 vUv;\n      in vec2 vL;\n      in vec2 vR;\n      in vec2 vT;\n      in vec2 vB;\n      out vec4 fragColor;\n      \n    uniform sampler2D uTarget;\n    uniform float uAspect;\n    uniform vec3 uColor;\n    uniform vec2 uPoint;\n    uniform float uRadius;\n    void main() {\n      vec2 p = vUv - uPoint;\n      p.x *= uAspect;\n      fragColor = vec4(texture(uTarget, vUv).xyz + exp(-dot(p, p) / uRadius) * uColor, 1.0);\n    }\n  \n    "
+    },
+    {
+      "type": 35633,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n    precision highp float;\n    in vec3 position;\n    uniform vec2 texelSize;\n    out vec2 vUv;\n    out vec2 vL;\n    out vec2 vR;\n    out vec2 vT;\n    out vec2 vB;\n    void main() {\n      vUv = position.xy * 0.5 + 0.5;\n      vL = vUv - vec2(texelSize.x, 0.0);\n      vR = vUv + vec2(texelSize.x, 0.0);\n      vT = vUv + vec2(0.0, texelSize.y);\n      vB = vUv - vec2(0.0, texelSize.y);\n      gl_Position = vec4(position.xy, 0.0, 1.0);\n    }\n  "
+    },
+    {
+      "type": 35632,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n      precision highp float;\n      precision highp sampler2D;\n      uniform vec2 texelSize;\n      in vec2 vUv;\n      in vec2 vL;\n      in vec2 vR;\n      in vec2 vT;\n      in vec2 vB;\n      out vec4 fragColor;\n      \n    uniform sampler2D uVelocity;\n    void main() {\n      float L = texture(uVelocity, vL).x;\n      float R = texture(uVelocity, vR).x;\n      float T = texture(uVelocity, vT).y;\n      float B = texture(uVelocity, vB).y;\n      vec2 C = texture(uVelocity, vUv).xy;\n      if (vL.x < 0.0) L = -C.x;\n      if (vR.x > 1.0) R = -C.x;\n      if (vT.y > 1.0) T = -C.y;\n      if (vB.y < 0.0) B = -C.y;\n      fragColor = vec4(0.5 * (R - L + T - B), 0.0, 0.0, 1.0);\n    }\n  \n    "
+    },
+    {
+      "type": 35633,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n    precision highp float;\n    in vec3 position;\n    uniform vec2 texelSize;\n    out vec2 vUv;\n    out vec2 vL;\n    out vec2 vR;\n    out vec2 vT;\n    out vec2 vB;\n    void main() {\n      vUv = position.xy * 0.5 + 0.5;\n      vL = vUv - vec2(texelSize.x, 0.0);\n      vR = vUv + vec2(texelSize.x, 0.0);\n      vT = vUv + vec2(0.0, texelSize.y);\n      vB = vUv - vec2(0.0, texelSize.y);\n      gl_Position = vec4(position.xy, 0.0, 1.0);\n    }\n  "
+    },
+    {
+      "type": 35632,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n      precision highp float;\n      precision highp sampler2D;\n      uniform vec2 texelSize;\n      in vec2 vUv;\n      in vec2 vL;\n      in vec2 vR;\n      in vec2 vT;\n      in vec2 vB;\n      out vec4 fragColor;\n      \n    uniform sampler2D uTexture;\n    uniform float uValue;\n    void main() {\n      fragColor = uValue * texture(uTexture, vUv);\n    }\n  \n    "
+    },
+    {
+      "type": 35633,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n    precision highp float;\n    in vec3 position;\n    uniform vec2 texelSize;\n    out vec2 vUv;\n    out vec2 vL;\n    out vec2 vR;\n    out vec2 vT;\n    out vec2 vB;\n    void main() {\n      vUv = position.xy * 0.5 + 0.5;\n      vL = vUv - vec2(texelSize.x, 0.0);\n      vR = vUv + vec2(texelSize.x, 0.0);\n      vT = vUv + vec2(0.0, texelSize.y);\n      vB = vUv - vec2(0.0, texelSize.y);\n      gl_Position = vec4(position.xy, 0.0, 1.0);\n    }\n  "
+    },
+    {
+      "type": 35632,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n      precision highp float;\n      precision highp sampler2D;\n      uniform vec2 texelSize;\n      in vec2 vUv;\n      in vec2 vL;\n      in vec2 vR;\n      in vec2 vT;\n      in vec2 vB;\n      out vec4 fragColor;\n      \n    uniform sampler2D uPressure;\n    uniform sampler2D uDivergence;\n    void main() {\n      float L = texture(uPressure, vL).x;\n      float R = texture(uPressure, vR).x;\n      float T = texture(uPressure, vT).x;\n      float B = texture(uPressure, vB).x;\n      float div = texture(uDivergence, vUv).x;\n      fragColor = vec4((L + R + B + T - div) * 0.25, 0.0, 0.0, 1.0);\n    }\n  \n    "
+    },
+    {
+      "type": 35633,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n    precision highp float;\n    in vec3 position;\n    uniform vec2 texelSize;\n    out vec2 vUv;\n    out vec2 vL;\n    out vec2 vR;\n    out vec2 vT;\n    out vec2 vB;\n    void main() {\n      vUv = position.xy * 0.5 + 0.5;\n      vL = vUv - vec2(texelSize.x, 0.0);\n      vR = vUv + vec2(texelSize.x, 0.0);\n      vT = vUv + vec2(0.0, texelSize.y);\n      vB = vUv - vec2(0.0, texelSize.y);\n      gl_Position = vec4(position.xy, 0.0, 1.0);\n    }\n  "
+    },
+    {
+      "type": 35632,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n      precision highp float;\n      precision highp sampler2D;\n      uniform vec2 texelSize;\n      in vec2 vUv;\n      in vec2 vL;\n      in vec2 vR;\n      in vec2 vT;\n      in vec2 vB;\n      out vec4 fragColor;\n      \n    uniform sampler2D uPressure;\n    uniform sampler2D uVelocity;\n    void main() {\n      float L = texture(uPressure, vL).x;\n      float R = texture(uPressure, vR).x;\n      float T = texture(uPressure, vT).x;\n      float B = texture(uPressure, vB).x;\n      fragColor = vec4(texture(uVelocity, vUv).xy - vec2(R - L, T - B), 0.0, 1.0);\n    }\n  \n    "
+    },
+    {
+      "type": 35633,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n    precision highp float;\n    in vec3 position;\n    uniform vec2 texelSize;\n    out vec2 vUv;\n    out vec2 vL;\n    out vec2 vR;\n    out vec2 vT;\n    out vec2 vB;\n    void main() {\n      vUv = position.xy * 0.5 + 0.5;\n      vL = vUv - vec2(texelSize.x, 0.0);\n      vR = vUv + vec2(texelSize.x, 0.0);\n      vT = vUv + vec2(0.0, texelSize.y);\n      vB = vUv - vec2(0.0, texelSize.y);\n      gl_Position = vec4(position.xy, 0.0, 1.0);\n    }\n  "
+    },
+    {
+      "type": 35632,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n      precision highp float;\n      precision highp sampler2D;\n      uniform vec2 texelSize;\n      in vec2 vUv;\n      in vec2 vL;\n      in vec2 vR;\n      in vec2 vT;\n      in vec2 vB;\n      out vec4 fragColor;\n      \n    uniform sampler2D uVelocity;\n    uniform sampler2D uSource;\n    uniform float uDt;\n    uniform float uDissipation;\n    void main() {\n      vec2 coord = vUv - uDt * texture(uVelocity, vUv).xy * texelSize;\n      fragColor = vec4(uDissipation * texture(uSource, coord).xyz, 1.0);\n    }\n  \n    "
+    },
+    {
+      "type": 35633,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n    precision highp float;\n    in vec3 position;\n    uniform vec2 texelSize;\n    out vec2 vUv;\n    out vec2 vL;\n    out vec2 vR;\n    out vec2 vT;\n    out vec2 vB;\n    void main() {\n      vUv = position.xy * 0.5 + 0.5;\n      vL = vUv - vec2(texelSize.x, 0.0);\n      vR = vUv + vec2(texelSize.x, 0.0);\n      vT = vUv + vec2(0.0, texelSize.y);\n      vB = vUv - vec2(0.0, texelSize.y);\n      gl_Position = vec4(position.xy, 0.0, 1.0);\n    }\n  "
+    },
+    {
+      "type": 35632,
+      "text": "#version 300 es\n#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME \n\n      precision highp float;\n      precision highp sampler2D;\n      uniform vec2 texelSize;\n      in vec2 vUv;\n      in vec2 vL;\n      in vec2 vR;\n      in vec2 vT;\n      in vec2 vB;\n      out vec4 fragColor;\n      \n    uniform sampler2D uDensity;\n    uniform vec3 uColor;\n    uniform float uIntensity;\n    uniform sampler2D uMask;\n    uniform vec4 uMaskRect;\n    uniform float uMaskIntensity;\n    uniform float uMaskOpacity;\n    void main() {\n      float density = texture(uDensity, vUv).b;\n      vec2 m = (vUv - uMaskRect.xy) / uMaskRect.zw;\n      float inside = step(0.0, m.x) * step(m.x, 1.0) * step(0.0, m.y) * step(m.y, 1.0);\n      float logo = texture(uMask, m).a * inside * uMaskOpacity * clamp(density * uMaskIntensity, 0.0, 1.0);\n      float a = max(clamp(density * uIntensity, 0.0, 1.0), logo);\n      fragColor = vec4(uColor * a, a);\n    }\n  \n    "
+    }
+  ],
+  "draws": 1504,
+  "uniforms": [],
+  "sizes": [
+    [
+      3553,
+      0,
+      6408,
+      1,
+      1,
+      0,
+      6408,
+      5121,
+      "0,0,0,0"
+    ],
+    [
+      34069,
+      0,
+      6408,
+      1,
+      1,
+      0,
+      6408,
+      5121,
+      "0,0,0,0"
+    ],
+    [
+      34070,
+      0,
+      6408,
+      1,
+      1,
+      0,
+      6408,
+      5121,
+      "0,0,0,0"
+    ],
+    [
+      34071,
+      0,
+      6408,
+      1,
+      1,
+      0,
+      6408,
+      5121,
+      "0,0,0,0"
+    ],
+    [
+      34072,
+      0,
+      6408,
+      1,
+      1,
+      0,
+      6408,
+      5121,
+      "0,0,0,0"
+    ],
+    [
+      34073,
+      0,
+      6408,
+      1,
+      1,
+      0,
+      6408,
+      5121,
+      "0,0,0,0"
+    ],
+    [
+      34074,
+      0,
+      6408,
+      1,
+      1,
+      0,
+      6408,
+      5121,
+      "0,0,0,0"
+    ],
+    [
+      3553,
+      0,
+      33327,
+      128,
+      128,
+      0,
+      33319,
+      5131,
+      "null"
+    ],
+    [
+      3553,
+      0,
+      34842,
+      512,
+      512,
+      0,
+      6408,
+      5131,
+      "null"
+    ],
+    [
+      3553,
+      0,
+      33325,
+      128,
+      128,
+      0,
+      6403,
+      5131,
+      "null"
+    ],
+    [
+      3553,
+      0,
+      33325,
+      128,
+      128,
+      0,
+      6403,
+      5131,
+      "null"
+    ],
+    [
+      3553,
+      0,
+      33325,
+      128,
+      128,
+      0,
+      6403,
+      5131,
+      "null"
+    ],
+    [
+      3553,
+      0,
+      33327,
+      128,
+      128,
+      0,
+      33319,
+      5131,
+      "null"
+    ],
+    [
+      3553,
+      0,
+      34842,
+      512,
+      512,
+      0,
+      6408,
+      5131,
+      "null"
+    ]
+  ],
+  "canvases": [
+    {
+      "class": "fluid-cur",
+      "width": 1440,
+      "height": 900,
+      "style": null,
+      "display": "block",
+      "opacity": "0.25",
+      "blend": "screen",
+      "zIndex": "12000",
+      "pointer": "none"
+    }
+  ],
+  "scripts": [
+    "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=69e0bb41d2ab22009f0e60c1",
+    "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/js/webflow.a0aa6ca1.b7683852b8a60d8e.js",
+    "https://unpkg.com/@barba/core",
+    "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js",
+    "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js",
+    "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js",
+    "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/CustomEase.min.js",
+    "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Flip.min.js",
+    "https://unpkg.com/lenis@1.3.21/dist/lenis.min.js",
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js",
+    "https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js",
+    "https://assets.panacheproperties.com/ActiveFrame.js",
+    "https://assets.slater.app/slater/19858/59707.js?v=1.0"
+  ],
+  "requests": [
+    {
+      "url": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/js/webflow.a0aa6ca1.b7683852b8a60d8e.js",
+      "status": 200
+    },
+    {
+      "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=69e0bb41d2ab22009f0e60c1",
+      "status": 200
+    },
+    {
+      "url": "https://unpkg.com/lenis@1.3.21/dist/lenis.min.js",
+      "status": 200
+    },
+    {
+      "url": "https://assets.panacheproperties.com/ActiveFrame.js",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Flip.min.js",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/CustomEase.min.js",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js",
+      "status": 200
+    },
+    {
+      "url": "https://unpkg.com/@barba/core@2.10.3/dist/barba.umd.js",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/lottie-web@5.12.2/build/player/lottie.min.js",
+      "status": 200
+    },
+    {
+      "url": "https://assets.slater.app/slater/19858/59707.js?v=1.0",
+      "status": 200
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.157.0/build/three.module.js",
+      "status": 200
+    },
+    {
+      "url": "https://assets.panacheproperties.com/tftl-logo_white.json",
+      "status": 200
+    }
+  ]
+}

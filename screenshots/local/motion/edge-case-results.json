@@ -1,0 +1,36 @@
+[
+  {
+    "test": "reduced-motion first load: visible text, paused movies, no splitting",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile gallery actual touch swipe and unlock",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "desktop gallery bounded pan and non-dismiss backdrop",
+    "status": "pass",
+    "detail": {
+      "x": 380,
+      "y": 200,
+      "scale": 2.32
+    }
+  },
+  {
+    "test": "no WebCodecs: original source MP4 remains moving",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "desktop CTA modal fade/Escape/unlock",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "mobile original video modal play/Escape/unlock",
+    "status": "pass",
+    "detail": null
+  }
+]

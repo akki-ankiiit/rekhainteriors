@@ -1,0 +1,30 @@
+{
+  "slow": {
+    "sum": 5128667,
+    "peak": 255,
+    "active": 147968,
+    "width": 1440,
+    "height": 900
+  },
+  "fast": {
+    "sum": 7730765,
+    "peak": 255,
+    "active": 340784,
+    "width": 1440,
+    "height": 900
+  },
+  "reverse": {
+    "sum": 8775109,
+    "peak": 255,
+    "active": 412002,
+    "width": 1440,
+    "height": 900
+  },
+  "after1200": {
+    "sum": 1422983,
+    "peak": 255,
+    "active": 151890,
+    "width": 1440,
+    "height": 900
+  }
+}

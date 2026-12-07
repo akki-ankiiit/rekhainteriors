@@ -1,0 +1,322 @@
+{
+ "routes": {
+  "1440 /": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 13202
+  },
+  "1440 /about": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 6668
+  },
+  "1440 /projects": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 6285
+  },
+  "1440 /contact": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 1517
+  },
+  "1440 /projects/project-j": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 13790
+  },
+  "1440 /projects/project-s": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 14218
+  },
+  "1440 /projects/the-den": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 10139
+  },
+  "1440 /projects/project-g": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 2067
+  },
+  "390 /": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 7603
+  },
+  "390 /about": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 5963
+  },
+  "390 /projects": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 3700
+  },
+  "390 /contact": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 1279
+  },
+  "390 /projects/project-j": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 10394
+  },
+  "390 /projects/project-s": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 10370
+  },
+  "390 /projects/the-den": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 6525
+  },
+  "390 /projects/project-g": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 1891
+  },
+  "375 /": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 7312
+  },
+  "375 /about": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 5734
+  },
+  "375 /projects": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 3558
+  },
+  "375 /contact": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 1230
+  },
+  "375 /projects/project-j": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 9998
+  },
+  "375 /projects/project-s": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 9975
+  },
+  "375 /projects/the-den": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 6276
+  },
+  "375 /projects/project-g": {
+   "errors": [],
+   "failed": [],
+   "overflowX": false,
+   "preloaderHidden": true,
+   "h": 1819
+  }
+ },
+ "checks": {
+  "1440 nav /about": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 nav /projects": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 nav /contact": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 cta modal opens": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 cta modal closes on Escape": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 lightbox opens": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 lightbox NEXT -> 02": {
+   "ok": true,
+   "info": "02"
+  },
+  "1440 lightbox PREV -> 01": {
+   "ok": true,
+   "info": "01"
+  },
+  "1440 lightbox wraps to last": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 construction carousel hidden before reveal": {
+   "ok": true,
+   "info": "0"
+  },
+  "1440 construction carousel revealed": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 no errors in interactions": {
+   "ok": true,
+   "info": "[]"
+  },
+  "390 nav /about": {
+   "ok": true,
+   "info": ""
+  },
+  "390 nav /projects": {
+   "ok": true,
+   "info": ""
+  },
+  "390 nav /contact": {
+   "ok": true,
+   "info": ""
+  },
+  "390 cta modal opens": {
+   "ok": false,
+   "info": ""
+  },
+  "390 cta modal closes on Escape": {
+   "ok": true,
+   "info": ""
+  },
+  "390 lightbox opens": {
+   "ok": true,
+   "info": ""
+  },
+  "390 lightbox NEXT -> 02": {
+   "ok": true,
+   "info": "02"
+  },
+  "390 lightbox PREV -> 01": {
+   "ok": true,
+   "info": "01"
+  },
+  "390 lightbox wraps to last": {
+   "ok": true,
+   "info": ""
+  },
+  "390 construction carousel hidden before reveal": {
+   "ok": true,
+   "info": "0"
+  },
+  "390 construction carousel revealed": {
+   "ok": true,
+   "info": ""
+  },
+  "390 no errors in interactions": {
+   "ok": true,
+   "info": "[]"
+  },
+  "390 about accordion opens (+762px, same as original)": {
+   "ok": true,
+   "info": "3764->4526"
+  },
+  "form empty submit flags fields": {
+   "ok": true,
+   "info": "['name', 'email', 'checkbox']"
+  },
+  "form never fakes success": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 reduced motion: preloader skipped": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 reduced motion: hero heading visible": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 reduced motion: home videos paused": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 reduced motion: carousel not hidden": {
+   "ok": true,
+   "info": ""
+  },
+  "1440 reduced motion: no errors": {
+   "ok": true,
+   "info": "[]"
+  },
+  "390 reduced motion: preloader skipped": {
+   "ok": true,
+   "info": ""
+  },
+  "390 reduced motion: hero heading visible": {
+   "ok": true,
+   "info": ""
+  },
+  "390 reduced motion: home videos paused": {
+   "ok": true,
+   "info": ""
+  },
+  "390 reduced motion: carousel not hidden": {
+   "ok": true,
+   "info": ""
+  },
+  "390 reduced motion: no errors": {
+   "ok": true,
+   "info": "[]"
+  }
+ }
+}

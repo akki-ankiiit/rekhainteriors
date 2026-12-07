@@ -1,4 +1,4 @@
-# Lenval — Interaction Report
+# Panache — Interaction Report
 
 Generated: 2026-11-10T17:59:18+00:00. Source: live DOM after full scroll, computed styles, five scroll samples per route, an 8-step mouse-wheel test, and captured HTML.
 
@@ -155,7 +155,7 @@ The trigger opens a full-screen menu (fixed overlay count rises by one, header a
 
 | Stylesheet | Hover rules | Sample selectors |
 |---|---|---|
-| `lenvalproperties.webflow.shared.25fe0f737.min.css` | 5 | `.article-text a`<br>`.text-link`<br>`.w-lightbox-control`<br>`.w-lightbox-inactive,.w-lightbox-inactive`<br>`a:active,a` |
+| `panacheproperties.webflow.shared.25fe0f737.min.css` | 5 | `.article-text a`<br>`.text-link`<br>`.w-lightbox-control`<br>`.w-lightbox-inactive,.w-lightbox-inactive`<br>`a:active,a` |
 
 ## Smooth scrolling (8 mouse-wheel samples, 100 ms apart)
 
@@ -201,13 +201,13 @@ Autoplay / muted / loop / playsinline attributes are reported per route in the A
 
 | Route | mailto links | external agency links | Hash anchors |
 |---|---|---|---|
-| https://lenvalproperties.com/ | 2 | 1 | `(top)`×21, `hero`×1, `about`×1 |
-| https://lenvalproperties.com/about | 2 | 1 | `(top)`×13, `our-values`×2 |
-| https://lenvalproperties.com/projects | 2 | 1 | `(top)`×11 |
-| https://lenvalproperties.com/contact | 3 | 1 | `(top)`×11 |
-| https://lenvalproperties.com/projects/project-j | 0 | 0 | `(top)`×34 |
-| https://lenvalproperties.com/projects/project-s | 0 | 0 | `(top)`×33 |
-| https://lenvalproperties.com/projects/the-den | 0 | 0 | `(top)`×19 |
+| https://panacheproperties.com/ | 2 | 1 | `(top)`×21, `hero`×1, `about`×1 |
+| https://panacheproperties.com/about | 2 | 1 | `(top)`×13, `our-values`×2 |
+| https://panacheproperties.com/projects | 2 | 1 | `(top)`×11 |
+| https://panacheproperties.com/contact | 3 | 1 | `(top)`×11 |
+| https://panacheproperties.com/projects/project-j | 0 | 0 | `(top)`×34 |
+| https://panacheproperties.com/projects/project-s | 0 | 0 | `(top)`×33 |
+| https://panacheproperties.com/projects/the-den | 0 | 0 | `(top)`×19 |
 
 ## Notes
 

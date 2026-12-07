@@ -1,0 +1,175 @@
+{
+  "source": "https://panacheproperties.com/",
+  "sitemap": "https://panacheproperties.com/sitemap.xml (8 <loc> entries, lastmod 2026-08-17 to 2026-10-17)",
+  "robots": "User-agent: * / Allow: /",
+  "generated": "2026-11-11",
+  "routing": {
+    "framework": "Webflow CMS site with Barba.js 2.10.3 client-side navigation (data-barba=wrapper / container, data-barba-namespace per route)",
+    "trailing_slash": "Trailing-slash URLs 301 to the slash-less form (e.g. /about/ -> /about)",
+    "unknown_routes": "/privacy-policy and /terms-of-use return 404 on direct request. Policy PDFs are served from cdn.prod.website-files.com. Unknown routes are documented as 404 here; the frontend handoff says unknown routes redirect to /, which was not re-verified (UNVERIFIED).",
+    "hash_links": "Homepage uses #about and #hero anchors; /about uses #our-values; the nav entries 'Home' and 'Projects' include href=\"#\" placeholders"
+  },
+  "routes": [
+    {
+      "id": "home",
+      "path": "/",
+      "url": "https://panacheproperties.com/",
+      "barba_namespace": "home",
+      "title": "Panache Properties — Creators of Refined Living & Iconic Spaces",
+      "description": "Boutique residential developments in Abu Dhabi, built with intention and designed to endure.",
+      "in_sitemap": true,
+      "status": 200,
+      "captured": {
+        "html": ["research/raw/html/home-desktop.html", "research/raw/html/home-mobile.html"],
+        "capture_json": ["research/raw/capture/home-desktop.json", "research/raw/capture/home-mobile.json"],
+        "desktop_doc_height_px": 14220,
+        "screenshots": ["screenshots/original/desktop/", "screenshots/original/mobile/"]
+      },
+      "sections": ["hero", "about", "mission/exceptional-spaces", "projects (Project S / Project J / The Den)", "architecture", "creating-generational-spaces", "services", "quote", "footer"],
+      "links_out": ["/about", "/projects", "/projects/project-j", "/projects/project-s", "/projects/the-den", "/contact", "mailto:info@panachegroup.com", "https://thefirstthelast.agency/?utm_source=panache&utm_medium=article&utm_campaign=promo", "privacy and terms PDFs"]
+    },
+    {
+      "id": "about",
+      "path": "/about",
+      "url": "https://panacheproperties.com/about",
+      "barba_namespace": "about",
+      "title": "About — Panache Properties",
+      "in_sitemap": false,
+      "status": 200,
+      "note": "Present in the navigation and in the crawl but absent from sitemap.xml",
+      "captured": {
+        "html": ["research/raw/html/about-desktop.html", "research/raw/html/about-mobile.html"],
+        "capture_json": ["research/raw/capture/about-desktop.json", "research/raw/capture/about-mobile.json"]
+      },
+      "sections": ["hero (A Developer Building For Generations)", "our-values (#our-values)", "partnership", "quote", "footer"]
+    },
+    {
+      "id": "projects-index",
+      "path": "/projects",
+      "url": "https://panacheproperties.com/projects",
+      "barba_namespace": "projects",
+      "title": "Projects — Panache Properties",
+      "in_sitemap": false,
+      "status": 200,
+      "note": "Present in the navigation and in the crawl but absent from sitemap.xml",
+      "captured": {
+        "html": ["research/raw/html/projects-desktop.html", "research/raw/html/projects-mobile.html", "research/raw/html/projects-desktop-rendered.html", "research/raw/html/projects-mobile-rendered.html"],
+        "capture_json": ["research/raw/capture/projects-desktop.json", "research/raw/capture/projects-mobile.json"],
+        "rendered_desktop_height_px": 6285,
+        "rendered_mobile_height_px": 3700
+      },
+      "sections": ["intro (Spaces Defined by Uncompromising Detail)", "project cards: Project S, Project J, The Den, Project G (Coming soon, no link)", "quote", "footer"]
+    },
+    {
+      "id": "contact",
+      "path": "/contact",
+      "url": "https://panacheproperties.com/contact",
+      "barba_namespace": "contact",
+      "title": "Contact — Panache Properties",
+      "in_sitemap": false,
+      "status": 200,
+      "note": "Present in the navigation and in the crawl but absent from sitemap.xml",
+      "captured": {
+        "html": ["research/raw/html/contact-desktop.html", "research/raw/html/contact-mobile.html"],
+        "capture_json": ["research/raw/capture/contact-desktop.json", "research/raw/capture/contact-mobile.json"]
+      },
+      "sections": ["get-in-touch section (We Look Forward to Partnering with You)", "footer"]
+    },
+    {
+      "id": "project-j",
+      "path": "/projects/project-j",
+      "url": "https://panacheproperties.com/projects/project-j",
+      "barba_namespace": "project-j",
+      "title": "Project J — Panache Properties",
+      "description": "A Waterfront Residence Defined by Privacy.",
+      "in_sitemap": true,
+      "status": 200,
+      "captured": {
+        "html": ["research/raw/html/projects-project-j-desktop.html", "research/raw/html/projects-project-j-mobile.html"],
+        "capture_json": ["research/raw/capture/projects-project-j-desktop.json", "research/raw/capture/projects-project-j-mobile.json"]
+      },
+      "sections": ["hero (Project J)", "intro (location/size/completion/developer)", "gallery strip", "gallery", "what's inside (21 images)", "a residence coming to life (Swiper)", "location", "cta (Interested to Learn more? Let's Talk)", "footer", "modals: contact, menu, gallery lightbox, video, floating tips"]
+    },
+    {
+      "id": "project-s",
+      "path": "/projects/project-s",
+      "url": "https://panacheproperties.com/projects/project-s",
+      "barba_namespace": "project-s",
+      "title": "Project S — Panache Properties",
+      "description": "A Waterfront Residence Defined by Privacy.",
+      "in_sitemap": true,
+      "status": 200,
+      "captured": {
+        "html": ["research/raw/html/projects-project-s-desktop.html", "research/raw/html/projects-project-s-mobile.html"],
+        "capture_json": ["research/raw/capture/projects-project-s-desktop.json", "research/raw/capture/projects-project-s-mobile.json"]
+      },
+      "sections": ["hero (Project S)", "intro", "gallery strip", "gallery", "what's inside (11 images)", "a residence coming to life (Swiper)", "location", "cta", "footer", "modals"],
+      "note": "Intro copy is the same text as Project J (see site-inventory.md, copy quirks)"
+    },
+    {
+      "id": "the-den",
+      "path": "/projects/the-den",
+      "url": "https://panacheproperties.com/projects/the-den",
+      "barba_namespace": "the-den",
+      "title": "The Den — Panache Properties",
+      "description": "A Space Where Time Becomes Irrelevant.",
+      "in_sitemap": true,
+      "status": 200,
+      "captured": {
+        "html": ["research/raw/html/projects-the-den-desktop.html", "research/raw/html/projects-the-den-mobile.html"],
+        "capture_json": ["research/raw/capture/projects-the-den-desktop.json", "research/raw/capture/projects-the-den-mobile.json"]
+      },
+      "sections": ["hero (The Den)", "intro (Palm Jumeirah, Dubai / 5000 sqft / q1 2027)", "gallery strip", "gallery", "what's inside (15 images: Board Room, The Office, Executive Lounge)", "cta-less end: image section", "footer", "modals"],
+      "note": "No Swiper on this page; no CTA section with 'Let's Talk' heading captured"
+    },
+    {
+      "id": "project-g",
+      "path": "/projects/project-g",
+      "url": "https://panacheproperties.com/projects/project-g",
+      "barba_namespace": "project-g",
+      "title": "Project G — Panache Properties",
+      "description": "UNVERIFIED: no description captured",
+      "in_sitemap": true,
+      "status": 200,
+      "discovered_by": "sitemap.xml and the 'Project G' card on /projects (the original crawl in research/pages.json did NOT include this route)",
+      "index_card": "On /projects the Project G card shows 'Coming soon' and has no link. The route is reachable by direct URL.",
+      "captured": {
+        "html_static_curl": "research/raw/html/projects-project-g-static.html",
+        "html_rendered_desktop": "research/raw/html/projects-project-g-desktop-rendered.html",
+        "html_rendered_mobile": "research/raw/html/projects-project-g-mobile-rendered.html",
+        "capture_json": "research/raw/capture/projects-project-g-desktop-mobile.json",
+        "screenshots": ["screenshots/original/desktop/projects-project-g-full.png", "screenshots/original/mobile/projects-project-g-full.png"],
+        "rendered_desktop_height_px": 2067,
+        "rendered_mobile_height_px": 1891
+      },
+      "sections": ["hero (JUBAIL ISLAND, ABU DHABI / Project G, full-bleed image)", "location row (LOCATION / Jubail Island, Abu Dhabi)", "next block (ALL PROJECTS back link, Next -> Project S, image)", "footer"],
+      "anomalies": [
+        "Hero video element src points to the page URL itself (https://panacheproperties.com/projects/project-g) with empty poster; it is not a media file (UNVERIFIED how the original behaves)",
+        "Request blocked by ORB: cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg (also a 403 on other project pages)",
+        "Request aborted: pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm (ERR_ABORTED during capture; retry before porting)",
+        "No description, no spec table (sqft/completion), no gallery or lightbox captured"
+      ]
+    }
+  ],
+  "navigation": {
+    "header_links": [
+      {"label": "About us", "href": "/about"},
+      {"label": "Projects", "href": "/projects"},
+      {"label": "Contact", "href": "/contact"}
+    ],
+    "menu_modal_links": [
+      {"label": "Home", "href": "/"},
+      {"label": "About us", "href": "/about"},
+      {"label": "Projects", "href": "/projects"},
+      {"label": "Contact", "href": "/contact"}
+    ],
+    "footer_explore": ["Home", "About us", "Projects", "Contact"]
+  },
+  "not_found": ["/privacy-policy (404)", "/terms-of-use (404)", "/404test (404, control)"],
+  "open_items": [
+    "Confirm whether /about, /projects and /contact belong in sitemap.xml (they are missing from it; they are present in the site)",
+    "Confirm Project G full content (no description or gallery found) and whether the card 'Coming soon' should link to it",
+    "Confirm the Project G hero video behaviour (src is the page URL)",
+    "Re-run the lightbox NEXT/PREV test on project-s and the-den"
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "route": "/",
+    "viewport": "desktop",
+    "errors": []
+  },
+  {
+    "route": "/about",
+    "viewport": "desktop",
+    "errors": []
+  },
+  {
+    "route": "/projects",
+    "viewport": "desktop",
+    "errors": []
+  },
+  {
+    "route": "/contact",
+    "viewport": "desktop",
+    "errors": []
+  },
+  {
+    "route": "/projects/project-j",
+    "viewport": "desktop",
+    "errors": []
+  },
+  {
+    "route": "/projects/project-s",
+    "viewport": "desktop",
+    "errors": []
+  },
+  {
+    "route": "/projects/the-den",
+    "viewport": "desktop",
+    "errors": []
+  },
+  {
+    "route": "/",
+    "viewport": "mobile",
+    "errors": []
+  },
+  {
+    "route": "/about",
+    "viewport": "mobile",
+    "errors": []
+  },
+  {
+    "route": "/projects",
+    "viewport": "mobile",
+    "errors": []
+  },
+  {
+    "route": "/contact",
+    "viewport": "mobile",
+    "errors": []
+  },
+  {
+    "route": "/projects/project-j",
+    "viewport": "mobile",
+    "errors": []
+  },
+  {
+    "route": "/projects/project-s",
+    "viewport": "mobile",
+    "errors": []
+  },
+  {
+    "route": "/projects/the-den",
+    "viewport": "mobile",
+    "errors": []
+  }
+]

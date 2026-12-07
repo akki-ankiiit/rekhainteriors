@@ -1,0 +1,152 @@
+{
+ "routes": {
+  "desktop /": {
+   "h1": "Creators of Refined\nLiving & Iconic\nSpac",
+   "title": "Panache Properties \u2014 Creators of Refined Living & Iconic Spaces",
+   "docH": 13220,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "desktop /about": {
+   "h1": "A Developer Building\nFor Generations",
+   "title": "About \u2014 Panache Properties",
+   "docH": 6668,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "desktop /projects": {
+   "h1": "Spaces Defined by Uncompromising Detail",
+   "title": "Projects \u2014 Panache Properties",
+   "docH": 6285,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "desktop /contact": {
+   "h1": "GET IN TOUCH",
+   "title": "Contact \u2014 Panache Properties",
+   "docH": 1517,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "desktop /projects/project-j": {
+   "h1": "Project J",
+   "title": "Project J \u2014 Panache Properties",
+   "docH": 13790,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "desktop /projects/project-s": {
+   "h1": "Project S",
+   "title": "Project S \u2014 Panache Properties",
+   "docH": 14218,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "desktop /projects/the-den": {
+   "h1": "The Den",
+   "title": "The Den \u2014 Panache Properties",
+   "docH": 10139,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "desktop /projects/project-g": {
+   "h1": "Project G",
+   "title": "Project G \u2014 Panache Properties",
+   "docH": 2067,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "mobile /": {
+   "h1": "Creators of Refined\nLiving & Iconic Spac",
+   "title": "Panache Properties \u2014 Creators of Refined Living & Iconic Spaces",
+   "docH": 7620,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "mobile /about": {
+   "h1": "A Developer Building For\nGenerations",
+   "title": "About \u2014 Panache Properties",
+   "docH": 3764,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "mobile /projects": {
+   "h1": "Spaces Defined by\nUncompromising Detail",
+   "title": "Projects \u2014 Panache Properties",
+   "docH": 3700,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "mobile /contact": {
+   "h1": "GET IN TOUCH",
+   "title": "Contact \u2014 Panache Properties",
+   "docH": 1279,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "mobile /projects/project-j": {
+   "h1": "Project J",
+   "title": "Project J \u2014 Panache Properties",
+   "docH": 10394,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "mobile /projects/project-s": {
+   "h1": "Project S",
+   "title": "Project S \u2014 Panache Properties",
+   "docH": 10370,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "mobile /projects/the-den": {
+   "h1": "The Den",
+   "title": "The Den \u2014 Panache Properties",
+   "docH": 6525,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  },
+  "mobile /projects/project-g": {
+   "h1": "Project G",
+   "title": "Project G \u2014 Panache Properties",
+   "docH": 1891,
+   "overflowX": false,
+   "errors": [],
+   "failed": []
+  }
+ },
+ "checks": {
+  "form": {
+   "countryOptions": 94,
+   "countryDefault": "+971",
+   "emptySubmitInvalidFields": [
+    "name",
+    "email",
+    "checkbox"
+   ],
+   "emptySubmitShowsSuccess": false,
+   "badEmailInvalid": [
+    "email"
+   ],
+   "validNoEndpoint_success": false,
+   "validNoEndpoint_error": true
+  },
+  "form_pageerrors": [],
+  "lottieSvg": 1,
+  "unknownRouteFinalPath": "/"
+ }
+}

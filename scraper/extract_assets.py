@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Asset extraction for the Lenval clone.
+"""Asset extraction for the Panache clone.
 
 Stages (run in order, or `all`):
   capture  Playwright loads every route at desktop and mobile widths, scrolls to
@@ -37,11 +37,11 @@ TMP = RAW / "tmp"
 ASSETS = ROOT / "public" / "assets"
 PAGES = json.loads((RESEARCH / "pages.json").read_text(encoding="utf-8"))
 VIEWPORTS = {"desktop": (1440, 1000), "mobile": (390, 844)}
-SCAN_HOSTS = {"lenvalproperties.com", "www.lenvalproperties.com", "assets.lenvalproperties.com",
+SCAN_HOSTS = {"panacheproperties.com", "www.panacheproperties.com", "assets.panacheproperties.com",
               "cdn.prod.website-files.com"}
 HDRS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                       "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-        "Accept": "*/*", "Referer": "https://lenvalproperties.com/"}
+        "Accept": "*/*", "Referer": "https://panacheproperties.com/"}
 
 MEDIA_TYPES = {
     ".webp": "image", ".avif": "image", ".png": "image", ".jpg": "image", ".jpeg": "image",
@@ -291,11 +291,11 @@ async def run_probes(page, vp_name, url):
 
     async def transition_probe():
         here = url.rstrip("/")
-        targets = [t for t in ("about", "projects", "contact") if here != f"https://lenvalproperties.com/{t}"]
+        targets = [t for t in ("about", "projects", "contact") if here != f"https://panacheproperties.com/{t}"]
         selectors = []
         for t in targets:
-            selectors += [f'header a[href="/{t}"]', f'header a[href="https://lenvalproperties.com/{t}"]',
-                          f'a[href="/{t}"]', f'a[href="https://lenvalproperties.com/{t}"]']
+            selectors += [f'header a[href="/{t}"]', f'header a[href="https://panacheproperties.com/{t}"]',
+                          f'a[href="/{t}"]', f'a[href="https://panacheproperties.com/{t}"]']
         pick = await page.evaluate(PICK_JS, [selectors, "nav"])
         if not pick:
             return {"found": False}

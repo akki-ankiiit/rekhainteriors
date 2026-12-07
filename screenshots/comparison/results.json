@@ -1,0 +1,3019 @@
+{
+ "home-desktop": {
+  "original": {
+   "docH": 13220,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 450,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 900,
+     "h": 790,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1690,
+     "h": 716,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2406,
+     "h": 6300,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 8706,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 9606,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 10506,
+     "h": 671,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 11178,
+     "h": 1426,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 12603,
+     "h": 617,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Creators of Refined Living & Iconic Spac",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 1141,
+    "h": 137,
+    "w": 422
+   },
+   "header": {
+    "top": 12320,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 13220,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 450,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 900,
+     "h": 790,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1690,
+     "h": 716,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2406,
+     "h": 6300,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 8706,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 9606,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 10506,
+     "h": 671,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 11178,
+     "h": 1426,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 12603,
+     "h": 617,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Creators of Refined Living & Iconic Spac",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 1141,
+    "h": 137,
+    "w": 422
+   },
+   "header": {
+    "top": 12234,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_900px": [
+   63.1,
+   3.2,
+   38.8,
+   28.3,
+   0.0,
+   24.6,
+   29.2,
+   0.0,
+   20.2,
+   39.7,
+   12.5,
+   32.5,
+   28.4,
+   55.2,
+   2.9
+  ],
+  "heightDelta": 0
+ },
+ "about-desktop": {
+  "original": {
+   "docH": 6668,
+   "secs": [
+    {
+     "cls": "section theme_on-gray isolate",
+     "top": 450,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 900,
+     "h": 504,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1404,
+     "h": 2250,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 3654,
+     "h": 972,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 4626,
+     "h": 1426,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 6051,
+     "h": 617,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "A Developer Building For Generations",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 814,
+    "h": 173,
+    "w": 466
+   },
+   "header": {
+    "top": 5768,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 6668,
+   "secs": [
+    {
+     "cls": "section theme_on-gray isolate",
+     "top": 0,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 900,
+     "h": 504,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1404,
+     "h": 2250,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 3654,
+     "h": 972,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 4626,
+     "h": 1426,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 6051,
+     "h": 617,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "A Developer Building For Generations",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 407,
+    "h": 86,
+    "w": 466
+   },
+   "header": {
+    "top": 0,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_900px": [
+   125.8,
+   4.2,
+   8.6,
+   0.0,
+   48.8,
+   48.7,
+   48.3,
+   3.1
+  ],
+  "heightDelta": 0
+ },
+ "projects-desktop": {
+  "original": {
+   "docH": 6285,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 0,
+     "h": 643,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 643,
+     "h": 3600,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 4243,
+     "h": 1426,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 5668,
+     "h": 617,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Spaces Defined by Uncompromising Detail",
+    "size": "36px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "36px",
+    "top": 115,
+    "h": 36,
+    "w": 706
+   },
+   "header": {
+    "top": 5385,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 6285,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 0,
+     "h": 643,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 643,
+     "h": 3600,
+     "w": 1440
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 4243,
+     "h": 1426,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 5668,
+     "h": 617,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Spaces Defined by Uncompromising Detail",
+    "size": "36px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "36px",
+    "top": 115,
+    "h": 36,
+    "w": 706
+   },
+   "header": {
+    "top": 5299,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_900px": [
+   1.0,
+   50.0,
+   48.2,
+   53.8,
+   45.9,
+   54.5,
+   18.0
+  ],
+  "heightDelta": 0
+ },
+ "contact-desktop": {
+  "original": {
+   "docH": 1517,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 0,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 900,
+     "h": 617,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Get in Touch",
+    "size": "9.9px",
+    "font": "\"Helvetica Now Display\", Arial",
+    "lh": "14.355px",
+    "top": 122,
+    "h": 14,
+    "w": 346
+   },
+   "header": {
+    "top": 0,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 1517,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 0,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 900,
+     "h": 617,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Get in Touch",
+    "size": "9.9px",
+    "font": "\"Helvetica Now Display\", Arial",
+    "lh": "14.355px",
+    "top": 122,
+    "h": 14,
+    "w": 346
+   },
+   "header": {
+    "top": 0,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_900px": [
+   0.5,
+   2.6
+  ],
+  "heightDelta": 0
+ },
+ "projects-project-j-desktop": {
+  "original": {
+   "docH": 13790,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 900,
+     "h": 1050,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 1950,
+     "h": 2384,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 4334,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 5234,
+     "h": 4590,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 9824,
+     "h": 886,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 10710,
+     "h": 1280,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 11989,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 12889,
+     "h": 901,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Project J",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 144,
+    "h": 50,
+    "w": 706
+   },
+   "header": {
+    "top": 12890,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 13790,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 900,
+     "h": 1050,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 1950,
+     "h": 2384,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 4334,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 5234,
+     "h": 4590,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 9824,
+     "h": 886,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 10710,
+     "h": 1280,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 11989,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 12889,
+     "h": 901,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Project J",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 144,
+    "h": 50,
+    "w": 706
+   },
+   "header": {
+    "top": 0,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_900px": [
+   51.7,
+   0.2,
+   19.2,
+   45.1,
+   43.2,
+   64.0,
+   48.0,
+   0.0,
+   44.8,
+   3.2,
+   0.0,
+   14.5,
+   93.1,
+   38.5,
+   14.5,
+   71.1
+  ],
+  "heightDelta": 0
+ },
+ "projects-project-s-desktop": {
+  "original": {
+   "docH": 14218,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 900,
+     "h": 1050,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 1950,
+     "h": 2812,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 4762,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 5662,
+     "h": 4590,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 10252,
+     "h": 886,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 11137,
+     "h": 1280,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 12417,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 13317,
+     "h": 901,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Project S",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 144,
+    "h": 50,
+    "w": 706
+   },
+   "header": {
+    "top": 13318,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 14218,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 900,
+     "h": 1050,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 1950,
+     "h": 2812,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 4762,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 5662,
+     "h": 4590,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 10252,
+     "h": 886,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 11137,
+     "h": 1280,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 12417,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 13317,
+     "h": 901,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Project S",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 144,
+    "h": 50,
+    "w": 706
+   },
+   "header": {
+    "top": 12836,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_900px": [
+   52.6,
+   1.5,
+   9.7,
+   50.7,
+   15.7,
+   47.9,
+   68.1,
+   14.0,
+   51.8,
+   3.1,
+   0.0,
+   0.0,
+   73.7,
+   64.6,
+   2.7,
+   39.4
+  ],
+  "heightDelta": 0
+ },
+ "projects-the-den-desktop": {
+  "original": {
+   "docH": 10139,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 900,
+     "h": 648,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 1548,
+     "h": 4001,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 5548,
+     "h": 3690,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 9238,
+     "h": 901,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "The Den",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 144,
+    "h": 50,
+    "w": 706
+   },
+   "header": {
+    "top": 9239,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 10139,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 900,
+     "h": 648,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 1548,
+     "h": 4001,
+     "w": 1440
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 5548,
+     "h": 3690,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 9238,
+     "h": 901,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "The Den",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 144,
+    "h": 50,
+    "w": 706
+   },
+   "header": {
+    "top": 9153,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_900px": [
+   48.3,
+   5.8,
+   19.8,
+   12.6,
+   7.4,
+   34.9,
+   34.9,
+   12.9,
+   0.0,
+   0.0,
+   8.6,
+   85.4
+  ],
+  "heightDelta": 0
+ },
+ "projects-project-g-desktop": {
+  "original": {
+   "docH": 2067,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 900,
+     "h": 266,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 1166,
+     "h": 901,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Project G",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 144,
+    "h": 50,
+    "w": 706
+   },
+   "header": {
+    "top": 1167,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 2067,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 900,
+     "w": 1440
+    },
+    {
+     "cls": "section clip",
+     "top": 900,
+     "h": 266,
+     "w": 1440
+    },
+    {
+     "cls": "section",
+     "top": 1166,
+     "h": 901,
+     "w": 1440
+    }
+   ],
+   "h1": {
+    "text": "Project G",
+    "size": "57.6px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "43.2px",
+    "top": 144,
+    "h": 50,
+    "w": 706
+   },
+   "header": {
+    "top": 1081,
+    "h": 43,
+    "w": 1440
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_900px": [
+   34.6,
+   1.2,
+   64.6
+  ],
+  "heightDelta": 0
+ },
+ "home-mobile": {
+  "original": {
+   "docH": 7620,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 253,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 844,
+     "h": 910,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1754,
+     "h": 620,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2374,
+     "h": 1560,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 3934,
+     "h": 779,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 4712,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 5556,
+     "h": 736,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 6293,
+     "h": 893,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 7186,
+     "h": 435,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Creators of Refined Living & Iconic Spac",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 965,
+    "h": 63,
+    "w": 279
+   },
+   "header": {
+    "top": 6776,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 7620,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 844,
+     "h": 910,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1754,
+     "h": 620,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2374,
+     "h": 1560,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 3934,
+     "h": 779,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 4712,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 5556,
+     "h": 736,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 6293,
+     "h": 893,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 7186,
+     "h": 435,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Creators of Refined Living & Iconic Spac",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 712,
+    "h": 63,
+    "w": 279
+   },
+   "header": {
+    "top": 6692,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_844px": [
+   88.0,
+   18.8,
+   6.1,
+   4.9,
+   5.1,
+   34.7,
+   22.6,
+   53.5,
+   30.0,
+   29.4
+  ],
+  "heightDelta": 0
+ },
+ "about-mobile": {
+  "original": {
+   "docH": 3764,
+   "secs": [
+    {
+     "cls": "section theme_on-gray isolate",
+     "top": 253,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 844,
+     "h": 474,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1318,
+     "h": 393,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 1712,
+     "h": 724,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2436,
+     "h": 893,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 3329,
+     "h": 435,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "A Developer Building For Generations",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 607,
+    "h": 111,
+    "w": 376
+   },
+   "header": {
+    "top": 2920,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 3764,
+   "secs": [
+    {
+     "cls": "section theme_on-gray isolate",
+     "top": 0,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 844,
+     "h": 474,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1318,
+     "h": 393,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 1712,
+     "h": 724,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2436,
+     "h": 893,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 3329,
+     "h": 435,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "A Developer Building For Generations",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 382,
+    "h": 56,
+    "w": 376
+   },
+   "header": {
+    "top": 2836,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_844px": [
+   114.1,
+   12.8,
+   57.4,
+   51.6,
+   7.2
+  ],
+  "heightDelta": 0
+ },
+ "projects-mobile": {
+  "original": {
+   "docH": 3700,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 0,
+     "h": 292,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 292,
+     "h": 2080,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2372,
+     "h": 893,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 3266,
+     "h": 435,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Spaces Defined by Uncompromising Detail",
+    "size": "24.375px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "24.375px",
+    "top": 84,
+    "h": 49,
+    "w": 348
+   },
+   "header": {
+    "top": 2856,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 3700,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 0,
+     "h": 292,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 292,
+     "h": 2080,
+     "w": 390
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2372,
+     "h": 893,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 3266,
+     "h": 435,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Spaces Defined by Uncompromising Detail",
+    "size": "24.375px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "24.375px",
+    "top": 84,
+    "h": 49,
+    "w": 348
+   },
+   "header": {
+    "top": 2772,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_844px": [
+   7.3,
+   4.1,
+   4.5,
+   48.4,
+   5.9
+  ],
+  "heightDelta": 0
+ },
+ "contact-mobile": {
+  "original": {
+   "docH": 1279,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 131,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 844,
+     "h": 435,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Get in Touch",
+    "size": "9.57589px",
+    "font": "\"Helvetica Now Display\", Arial",
+    "lh": "13.885px",
+    "top": 221,
+    "h": 14,
+    "w": 376
+   },
+   "header": {
+    "top": 435,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 1279,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 0,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 844,
+     "h": 435,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Get in Touch",
+    "size": "9.57589px",
+    "font": "\"Helvetica Now Display\", Arial",
+    "lh": "13.885px",
+    "top": 91,
+    "h": 14,
+    "w": 376
+   },
+   "header": {
+    "top": 0,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_844px": [
+   103.7,
+   7.5
+  ],
+  "heightDelta": 0
+ },
+ "projects-project-j-mobile": {
+  "original": {
+   "docH": 10394,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 844,
+     "h": 832,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 1676,
+     "h": 762,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2438,
+     "h": 543,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2982,
+     "h": 4304,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 7286,
+     "h": 716,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 8002,
+     "h": 703,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 8705,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 9549,
+     "h": 845,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Project J",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 111,
+    "h": 35,
+    "w": 376
+   },
+   "header": {
+    "top": 0,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 10394,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 844,
+     "h": 832,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 1676,
+     "h": 762,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2438,
+     "h": 543,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2982,
+     "h": 4304,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 7286,
+     "h": 716,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 8002,
+     "h": 703,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 8705,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 9549,
+     "h": 845,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Project J",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 111,
+    "h": 35,
+    "w": 376
+   },
+   "header": {
+    "top": 8479,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_844px": [
+   1.0,
+   13.6,
+   59.2,
+   23.5,
+   16.9,
+   0.1,
+   0.0,
+   0.0,
+   0.1,
+   0.2,
+   1.8,
+   0.0,
+   0.0
+  ],
+  "heightDelta": 0
+ },
+ "projects-project-s-mobile": {
+  "original": {
+   "docH": 10370,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 844,
+     "h": 832,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 1676,
+     "h": 738,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2414,
+     "h": 543,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2957,
+     "h": 4304,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 7262,
+     "h": 716,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 7977,
+     "h": 703,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 8681,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 9525,
+     "h": 845,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Project S",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 111,
+    "h": 35,
+    "w": 376
+   },
+   "header": {
+    "top": 9526,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 10370,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 844,
+     "h": 832,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 1676,
+     "h": 738,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2414,
+     "h": 543,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2957,
+     "h": 4304,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 7262,
+     "h": 716,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 7977,
+     "h": 703,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 8681,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 9525,
+     "h": 845,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Project S",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 111,
+    "h": 35,
+    "w": 376
+   },
+   "header": {
+    "top": 8460,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_844px": [
+   55.6,
+   13.6,
+   46.4,
+   39.0,
+   19.6,
+   1.1,
+   0.5,
+   19.5,
+   48.5,
+   32.7,
+   3.3,
+   14.2,
+   67.3
+  ],
+  "heightDelta": 0
+ },
+ "projects-the-den-mobile": {
+  "original": {
+   "docH": 6525,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 844,
+     "h": 564,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 1408,
+     "h": 811,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2219,
+     "h": 3460,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 5680,
+     "h": 845,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "The Den",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 111,
+    "h": 35,
+    "w": 376
+   },
+   "header": {
+    "top": 5681,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 6525,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 844,
+     "h": 564,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 1408,
+     "h": 811,
+     "w": 390
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2219,
+     "h": 3460,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 5680,
+     "h": 845,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "The Den",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 111,
+    "h": 35,
+    "w": 376
+   },
+   "header": {
+    "top": 5597,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_844px": [
+   50.2,
+   53.1,
+   24.2,
+   31.4,
+   0.8,
+   16.1,
+   50.1,
+   58.6
+  ],
+  "heightDelta": 0
+ },
+ "projects-project-g-mobile": {
+  "original": {
+   "docH": 1891,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 844,
+     "h": 202,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 1046,
+     "h": 845,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Project G",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 111,
+    "h": 35,
+    "w": 376
+   },
+   "header": {
+    "top": 1047,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 1891,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 844,
+     "w": 390
+    },
+    {
+     "cls": "section clip",
+     "top": 844,
+     "h": 202,
+     "w": 390
+    },
+    {
+     "cls": "section",
+     "top": 1046,
+     "h": 845,
+     "w": 390
+    }
+   ],
+   "h1": {
+    "text": "Project G",
+    "size": "34.8214px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "27.8571px",
+    "top": 111,
+    "h": 35,
+    "w": 376
+   },
+   "header": {
+    "top": 963,
+    "h": 42,
+    "w": 390
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_844px": [
+   34.9,
+   5.6,
+   60.7
+  ],
+  "heightDelta": 0
+ },
+ "home-mobile375": {
+  "original": {
+   "docH": 7328,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 244,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 812,
+     "h": 875,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1687,
+     "h": 596,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2283,
+     "h": 1500,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 3783,
+     "h": 749,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 4532,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 5344,
+     "h": 708,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 6052,
+     "h": 859,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 6910,
+     "h": 418,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Creators of Refined Living & Iconic Spac",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 928,
+    "h": 60,
+    "w": 268
+   },
+   "header": {
+    "top": 6516,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 7328,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 812,
+     "h": 875,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1687,
+     "h": 596,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2283,
+     "h": 1500,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 3783,
+     "h": 749,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 4532,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 5344,
+     "h": 708,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 6052,
+     "h": 859,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 6910,
+     "h": 418,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Creators of Refined Living & Iconic Spac",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 685,
+    "h": 60,
+    "w": 268
+   },
+   "header": {
+    "top": 6436,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_812px": [
+   88.0,
+   18.9,
+   6.2,
+   5.0,
+   5.2,
+   34.6,
+   22.6,
+   53.5,
+   29.9,
+   35.0
+  ],
+  "heightDelta": 0
+ },
+ "about-mobile375": {
+  "original": {
+   "docH": 3619,
+   "secs": [
+    {
+     "cls": "section theme_on-gray isolate",
+     "top": 244,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 812,
+     "h": 456,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1268,
+     "h": 378,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 1646,
+     "h": 696,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2343,
+     "h": 859,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 3201,
+     "h": 418,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "A Developer Building For Generations",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 584,
+    "h": 107,
+    "w": 362
+   },
+   "header": {
+    "top": 2807,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 3619,
+   "secs": [
+    {
+     "cls": "section theme_on-gray isolate",
+     "top": 0,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 812,
+     "h": 456,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-dark",
+     "top": 1268,
+     "h": 378,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 1646,
+     "h": 696,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2343,
+     "h": 859,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 3201,
+     "h": 418,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "A Developer Building For Generations",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 368,
+    "h": 54,
+    "w": 362
+   },
+   "header": {
+    "top": 2727,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_812px": [
+   114.1,
+   12.9,
+   57.6,
+   52.7,
+   7.3
+  ],
+  "heightDelta": 0
+ },
+ "projects-mobile375": {
+  "original": {
+   "docH": 3558,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 0,
+     "h": 281,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 281,
+     "h": 2000,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2281,
+     "h": 859,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 3140,
+     "h": 418,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Spaces Defined by Uncompromising Detail",
+    "size": "23.4375px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "23.4375px",
+    "top": 80,
+    "h": 47,
+    "w": 335
+   },
+   "header": {
+    "top": 0,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 3558,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 0,
+     "h": 281,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 281,
+     "h": 2000,
+     "w": 375
+    },
+    {
+     "cls": "section theme_on-color",
+     "top": 2281,
+     "h": 859,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 3140,
+     "h": 418,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Spaces Defined by Uncompromising Detail",
+    "size": "23.4375px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "23.4375px",
+    "top": 80,
+    "h": 47,
+    "w": 335
+   },
+   "header": {
+    "top": 2666,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_812px": [
+   2.5,
+   0.0,
+   4.6,
+   48.3,
+   6.0
+  ],
+  "heightDelta": 0
+ },
+ "contact-mobile375": {
+  "original": {
+   "docH": 1230,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 125,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 812,
+     "h": 418,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Get in Touch",
+    "size": "9.20759px",
+    "font": "\"Helvetica Now Display\", Arial",
+    "lh": "13.351px",
+    "top": 212,
+    "h": 13,
+    "w": 362
+   },
+   "header": {
+    "top": 418,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 1230,
+   "secs": [
+    {
+     "cls": "section",
+     "top": 0,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-dark",
+     "top": 812,
+     "h": 418,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Get in Touch",
+    "size": "9.20759px",
+    "font": "\"Helvetica Now Display\", Arial",
+    "lh": "13.351px",
+    "top": 87,
+    "h": 13,
+    "w": 362
+   },
+   "header": {
+    "top": 0,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_812px": [
+   102.9,
+   7.6
+  ],
+  "heightDelta": 0
+ },
+ "projects-project-j-mobile375": {
+  "original": {
+   "docH": 9998,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 812,
+     "h": 800,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 1612,
+     "h": 733,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2345,
+     "h": 522,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2867,
+     "h": 4141,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 7009,
+     "h": 688,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 7697,
+     "h": 676,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 8373,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 9185,
+     "h": 813,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Project J",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 107,
+    "h": 33,
+    "w": 362
+   },
+   "header": {
+    "top": 0,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 9998,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 812,
+     "h": 800,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 1612,
+     "h": 733,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2345,
+     "h": 522,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2867,
+     "h": 4141,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 7009,
+     "h": 688,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 7697,
+     "h": 676,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 8373,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 9185,
+     "h": 813,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Project J",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 107,
+    "h": 33,
+    "w": 362
+   },
+   "header": {
+    "top": 0,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_812px": [
+   1.1,
+   13.6,
+   59.2,
+   23.7,
+   16.8,
+   0.1,
+   0.0,
+   0.1,
+   0.1,
+   0.4,
+   1.9,
+   0.0,
+   0.0
+  ],
+  "heightDelta": 0
+ },
+ "projects-project-s-mobile375": {
+  "original": {
+   "docH": 9975,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 812,
+     "h": 800,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 1612,
+     "h": 710,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2322,
+     "h": 522,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2844,
+     "h": 4141,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 6985,
+     "h": 688,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 7673,
+     "h": 676,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 8350,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 9162,
+     "h": 813,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Project S",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 107,
+    "h": 33,
+    "w": 362
+   },
+   "header": {
+    "top": -0.0,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 9975,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 812,
+     "h": 800,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 1612,
+     "h": 710,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2322,
+     "h": 522,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2844,
+     "h": 4141,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 6985,
+     "h": 688,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 7673,
+     "h": 676,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 8350,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 9162,
+     "h": 813,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Project S",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 107,
+    "h": 33,
+    "w": 362
+   },
+   "header": {
+    "top": 8918,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_812px": [
+   0.8,
+   13.6,
+   46.5,
+   29.6,
+   20.9,
+   0.1,
+   0.0,
+   0.1,
+   0.1,
+   0.4,
+   1.9,
+   0.0,
+   0.0
+  ],
+  "heightDelta": 0
+ },
+ "projects-the-den-mobile375": {
+  "original": {
+   "docH": 6276,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 812,
+     "h": 542,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 1354,
+     "h": 780,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2134,
+     "h": 3329,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 5463,
+     "h": 813,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "The Den",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 107,
+    "h": 33,
+    "w": 362
+   },
+   "header": {
+    "top": 5464,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 6276,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 812,
+     "h": 542,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 1354,
+     "h": 780,
+     "w": 375
+    },
+    {
+     "cls": "section clip theme_on-color",
+     "top": 2134,
+     "h": 3329,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 5463,
+     "h": 813,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "The Den",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 107,
+    "h": 33,
+    "w": 362
+   },
+   "header": {
+    "top": 5384,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_812px": [
+   50.3,
+   53.1,
+   24.0,
+   31.4,
+   0.8,
+   16.1,
+   50.0,
+   58.6
+  ],
+  "heightDelta": 0
+ },
+ "projects-project-g-mobile375": {
+  "original": {
+   "docH": 1819,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 812,
+     "h": 194,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 1006,
+     "h": 813,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Project G",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 107,
+    "h": 33,
+    "w": 362
+   },
+   "header": {
+    "top": 1007,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "local": {
+   "docH": 1819,
+   "secs": [
+    {
+     "cls": "section theme_on-color",
+     "top": 0,
+     "h": 812,
+     "w": 375
+    },
+    {
+     "cls": "section clip",
+     "top": 812,
+     "h": 194,
+     "w": 375
+    },
+    {
+     "cls": "section",
+     "top": 1006,
+     "h": 813,
+     "w": 375
+    }
+   ],
+   "h1": {
+    "text": "Project G",
+    "size": "33.4821px",
+    "font": "\"Financier Display\", \"Times Ne",
+    "lh": "26.7857px",
+    "top": 107,
+    "h": 33,
+    "w": 362
+   },
+   "header": {
+    "top": 927,
+    "h": 40,
+    "w": 375
+   },
+   "bodyFont": "\"Helvetica Now Display\", Arial",
+   "bg": "rgb(33, 26, 25)"
+  },
+  "pixel_band_diff_per_812px": [
+   34.7,
+   5.6,
+   60.6
+  ],
+  "heightDelta": 0
+ }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "test": "desktop all five service tabs",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "desktop project hover and cursor tip",
+    "status": "pass",
+    "detail": {
+      "scale": 1.04
+    }
+  },
+  {
+    "test": "desktop all three sticky values",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "desktop project pin modal and inline gallery",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "desktop three route cycles: no trigger/clone accumulation",
+    "status": "pass",
+    "detail": [
+      {
+        "triggers": 48,
+        "detached": 0,
+        "clones": 14
+      },
+      {
+        "triggers": 48,
+        "detached": 0,
+        "clones": 14
+      },
+      {
+        "triggers": 48,
+        "detached": 0,
+        "clones": 14
+      }
+    ]
+  },
+  {
+    "test": "desktop \u2192 mobile \u2192 desktop and mobile accordion",
+    "status": "pass",
+    "detail": null
+  }
+]

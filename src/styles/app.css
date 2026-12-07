@@ -1,0 +1,22 @@
+/*
+ * App layer (hand-written). Everything above this file is generated from the original site
+ * (tokens, fonts, base, embeds). Keep this file small and documented.
+ *
+ * ANIMATION HANDOFF
+ * The original relies on JS to reveal split text and to show the preloader.
+ * Until the animation layer (Agent 3) adds the `js-anim` class to <html>, the page is fully
+ * visible and static:
+ *   - [data-prevent-flicker] stays visible (original: hidden until SplitText has run)
+ *   - the preloader overlay stays hidden (original: [data-preloader]{display:block})
+ * The animation layer should add `js-anim` to <html> before it hides/splits those elements.
+ */
+html:not(.js-anim) [data-prevent-flicker] {
+  visibility: visible;
+}
+
+html:not(.js-anim) [data-preloader] {
+  display: none;
+}
+
+/* The original splits nav labels into per-character inline-blocks, which disables kerning between glyphs. */
+.nav-item_label_text > [hover="text"] { font-kerning: none; }

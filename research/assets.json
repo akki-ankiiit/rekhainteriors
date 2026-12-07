@@ -29,7 +29,7 @@
   "pages": [
     {
       "slug": "about",
-      "url": "https://lenvalproperties.com/about",
+      "url": "https://panacheproperties.com/about",
       "viewports": {
         "desktop": {
           "status": 200,
@@ -131,7 +131,7 @@
     },
     {
       "slug": "contact",
-      "url": "https://lenvalproperties.com/contact",
+      "url": "https://panacheproperties.com/contact",
       "viewports": {
         "desktop": {
           "status": 200,
@@ -233,7 +233,7 @@
     },
     {
       "slug": "home",
-      "url": "https://lenvalproperties.com/",
+      "url": "https://panacheproperties.com/",
       "viewports": {
         "desktop": {
           "status": 200,
@@ -335,7 +335,7 @@
     },
     {
       "slug": "projects",
-      "url": "https://lenvalproperties.com/projects",
+      "url": "https://panacheproperties.com/projects",
       "viewports": {
         "desktop": {
           "status": 200,
@@ -437,7 +437,7 @@
     },
     {
       "slug": "projects-project-j",
-      "url": "https://lenvalproperties.com/projects/project-j",
+      "url": "https://panacheproperties.com/projects/project-j",
       "viewports": {
         "desktop": {
           "status": 200,
@@ -539,7 +539,7 @@
     },
     {
       "slug": "projects-project-s",
-      "url": "https://lenvalproperties.com/projects/project-s",
+      "url": "https://panacheproperties.com/projects/project-s",
       "viewports": {
         "desktop": {
           "status": 200,
@@ -641,7 +641,7 @@
     },
     {
       "slug": "projects-the-den",
-      "url": "https://lenvalproperties.com/projects/the-den",
+      "url": "https://panacheproperties.com/projects/the-den",
       "viewports": {
         "desktop": {
           "status": 200,
@@ -776,7 +776,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:font"
       ],
       "lazy": false,
@@ -793,7 +793,7 @@
           "hover": false,
           "fontFace": true,
           "fontFamily": "Helvetica Now Display",
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -833,7 +833,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:font"
       ],
       "lazy": false,
@@ -850,7 +850,7 @@
           "hover": false,
           "fontFace": true,
           "fontFamily": "Helvetica Now Display",
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -890,7 +890,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:font"
       ],
       "lazy": false,
@@ -907,7 +907,7 @@
           "hover": false,
           "fontFace": true,
           "fontFamily": "Helvetica Now Display",
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -947,7 +947,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css"
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css"
       ],
       "lazy": false,
       "loadedAfterScroll": false,
@@ -963,7 +963,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -1004,7 +1004,7 @@
       ],
       "sources": [
         "computed-bg",
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:image"
       ],
       "lazy": false,
@@ -1021,7 +1021,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [
@@ -1099,7 +1099,7 @@
       ],
       "sources": [
         "computed-bg",
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:image"
       ],
       "lazy": false,
@@ -1116,7 +1116,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-t-b:where(.w-variant-dd67dcf4-ec72-a0a4-4550-18be66b1655f)",
@@ -1125,7 +1125,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-t-b:where(.w-variant-faa2e498-e647-6c77-1791-5acb983c77d9)",
@@ -1134,7 +1134,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-t-b:where(.w-variant-94fca174-bee0-68b6-3405-902651807098)",
@@ -1143,7 +1143,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-l-r:where(.w-variant-f8d82d40-67d0-264f-e8ef-ac8ecf7f8c05)",
@@ -1152,7 +1152,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-lb-rt:where(.w-variant-f8d82d40-67d0-264f-e8ef-ac8ecf7f8c05)",
@@ -1161,7 +1161,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-lb-rt:where(.w-variant-dd67dcf4-ec72-a0a4-4550-18be66b1655f)",
@@ -1170,7 +1170,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-lt-rb:where(.w-variant-f8d82d40-67d0-264f-e8ef-ac8ecf7f8c05)",
@@ -1179,7 +1179,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [
@@ -1292,7 +1292,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css"
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css"
       ],
       "lazy": false,
       "loadedAfterScroll": false,
@@ -1308,7 +1308,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -1349,7 +1349,7 @@
       ],
       "sources": [
         "computed-bg",
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:image"
       ],
       "lazy": false,
@@ -1366,7 +1366,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [
@@ -1432,7 +1432,7 @@
       ],
       "sources": [
         "computed-bg",
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:image"
       ],
       "lazy": false,
@@ -1449,7 +1449,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [
@@ -1563,7 +1563,7 @@
       ],
       "sources": [
         "computed-bg",
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:image"
       ],
       "lazy": false,
@@ -1580,7 +1580,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-t-b:where(.w-variant-dd67dcf4-ec72-a0a4-4550-18be66b1655e)",
@@ -1589,7 +1589,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-t-b:where(.w-variant-faa2e498-e647-6c77-1791-5acb983c77d8)",
@@ -1598,7 +1598,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-t-b:where(.w-variant-94fca174-bee0-68b6-3405-902651807097)",
@@ -1607,7 +1607,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-t-b.light",
@@ -1616,7 +1616,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-l-r:where(.w-variant-ec49f24a-e34c-6378-5d75-1f82bb15a414)",
@@ -1625,7 +1625,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-lb-rt:where(.w-variant-ec49f24a-e34c-6378-5d75-1f82bb15a414)",
@@ -1634,7 +1634,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         },
         {
           "selector": ".line-lb-rt:where(.w-variant-dd67dcf4-ec72-a0a4-4550-18be66b1655e)",
@@ -1643,7 +1643,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [
@@ -1757,7 +1757,7 @@
       ],
       "sources": [
         "computed-bg",
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:image"
       ],
       "lazy": false,
@@ -1774,7 +1774,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [
@@ -1828,7 +1828,7 @@
       ],
       "sources": [
         "computed-bg",
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:image"
       ],
       "lazy": false,
@@ -1845,7 +1845,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [
@@ -1959,7 +1959,7 @@
       ],
       "sources": [
         "computed-bg",
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:image"
       ],
       "lazy": false,
@@ -1976,7 +1976,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [
@@ -2090,7 +2090,7 @@
       ],
       "sources": [
         "computed-bg",
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:image"
       ],
       "lazy": false,
@@ -2107,7 +2107,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [
@@ -2221,7 +2221,7 @@
       ],
       "sources": [
         "computed-bg",
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css"
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css"
       ],
       "lazy": false,
       "loadedAfterScroll": false,
@@ -2237,7 +2237,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [
@@ -2412,7 +2412,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://lenvalproperties.com/about"
+          "base": "https://panacheproperties.com/about"
         },
         {
           "selector": ".cookies_card, .floating-tip-card",
@@ -2421,7 +2421,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://lenvalproperties.com/contact"
+          "base": "https://panacheproperties.com/contact"
         },
         {
           "selector": ".cookies_card, .floating-tip-card",
@@ -2430,7 +2430,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://lenvalproperties.com/"
+          "base": "https://panacheproperties.com/"
         },
         {
           "selector": ".cookies_card, .floating-tip-card",
@@ -2439,7 +2439,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://lenvalproperties.com/projects"
+          "base": "https://panacheproperties.com/projects"
         },
         {
           "selector": ".cookies_card, .floating-tip-card",
@@ -2448,7 +2448,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://lenvalproperties.com/projects/project-j"
+          "base": "https://panacheproperties.com/projects/project-j"
         },
         {
           "selector": ".cookies_card, .floating-tip-card",
@@ -2457,7 +2457,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://lenvalproperties.com/projects/project-s"
+          "base": "https://panacheproperties.com/projects/project-s"
         },
         {
           "selector": ".cookies_card, .floating-tip-card",
@@ -2466,7 +2466,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://lenvalproperties.com/projects/the-den"
+          "base": "https://panacheproperties.com/projects/the-den"
         }
       ],
       "backgroundUsage": [],
@@ -2507,7 +2507,7 @@
       ],
       "sources": [
         "computed-bg",
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css"
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css"
       ],
       "lazy": false,
       "loadedAfterScroll": false,
@@ -2523,7 +2523,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [
@@ -2636,7 +2636,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css"
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css"
       ],
       "lazy": false,
       "loadedAfterScroll": false,
@@ -2652,7 +2652,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -20600,7 +20600,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:font"
       ],
       "lazy": false,
@@ -20617,7 +20617,7 @@
           "hover": false,
           "fontFace": true,
           "fontFamily": "Financier Display",
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -20802,13 +20802,13 @@
     },
     {
       "id": "A432",
-      "file": "6a88381a0b931013d91f079c_PRIVACY_POLICY_LENVAL.pdf",
-      "publicPath": "/assets/6a88381a0b931013d91f079c_PRIVACY_POLICY_LENVAL.pdf",
-      "localPath": "public/assets/6a88381a0b931013d91f079c_PRIVACY_POLICY_LENVAL.pdf",
-      "originalFilename": "6a88381a0b931013d91f079c_PRIVACY_POLICY_LENVAL.pdf",
-      "sourceUrl": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_LENVAL.pdf",
+      "file": "6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf",
+      "publicPath": "/assets/6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf",
+      "localPath": "public/assets/6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf",
+      "originalFilename": "6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf",
+      "sourceUrl": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf",
       "urls": [
-        "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_LENVAL.pdf"
+        "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf"
       ],
       "duplicateUrls": [],
       "kind": "document",
@@ -20846,13 +20846,13 @@
     },
     {
       "id": "A433",
-      "file": "6a8838267a119bbcfc8d9afa_TERMS_OF_USE_LENVAL.pdf",
-      "publicPath": "/assets/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_LENVAL.pdf",
-      "localPath": "public/assets/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_LENVAL.pdf",
-      "originalFilename": "6a8838267a119bbcfc8d9afa_TERMS_OF_USE_LENVAL.pdf",
-      "sourceUrl": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_LENVAL.pdf",
+      "file": "6a8838267a119bbcfc8d9afa_TERMS_OF_USE_PANACHE.pdf",
+      "publicPath": "/assets/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_PANACHE.pdf",
+      "localPath": "public/assets/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_PANACHE.pdf",
+      "originalFilename": "6a8838267a119bbcfc8d9afa_TERMS_OF_USE_PANACHE.pdf",
+      "sourceUrl": "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_PANACHE.pdf",
       "urls": [
-        "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_LENVAL.pdf"
+        "https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_PANACHE.pdf"
       ],
       "duplicateUrls": [],
       "kind": "document",
@@ -20989,9 +20989,9 @@
       "publicPath": "/assets/architecture-sketch.png",
       "localPath": "public/assets/architecture-sketch.png",
       "originalFilename": "architecture-sketch.png",
-      "sourceUrl": "https://assets.lenvalproperties.com/sketch/architecture-sketch.png",
+      "sourceUrl": "https://assets.panacheproperties.com/sketch/architecture-sketch.png",
       "urls": [
-        "https://assets.lenvalproperties.com/sketch/architecture-sketch.png"
+        "https://assets.panacheproperties.com/sketch/architecture-sketch.png"
       ],
       "duplicateUrls": [],
       "kind": "image",
@@ -21054,7 +21054,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css"
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css"
       ],
       "lazy": false,
       "loadedAfterScroll": false,
@@ -21070,7 +21070,7 @@
           "hover": false,
           "fontFace": false,
           "fontFamily": null,
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -21083,13 +21083,13 @@
       "publicPath": "/assets/fav_32x32_01.png",
       "localPath": "public/assets/fav_32x32_01.png",
       "originalFilename": "fav_32x32_01.png",
-      "sourceUrl": "https://assets.lenvalproperties.com/fav/fav_32x32_01.png",
+      "sourceUrl": "https://assets.panacheproperties.com/fav/fav_32x32_01.png",
       "urls": [
-        "https://assets.lenvalproperties.com/fav/fav_32x32_01.png",
-        "https://assets.lenvalproperties.com/fav/fav_32x32_06.png"
+        "https://assets.panacheproperties.com/fav/fav_32x32_01.png",
+        "https://assets.panacheproperties.com/fav/fav_32x32_06.png"
       ],
       "duplicateUrls": [
-        "https://assets.lenvalproperties.com/fav/fav_32x32_06.png"
+        "https://assets.panacheproperties.com/fav/fav_32x32_06.png"
       ],
       "kind": "image",
       "primaryRole": "image",
@@ -21130,9 +21130,9 @@
       "publicPath": "/assets/fav_32x32_02.png",
       "localPath": "public/assets/fav_32x32_02.png",
       "originalFilename": "fav_32x32_02.png",
-      "sourceUrl": "https://assets.lenvalproperties.com/fav/fav_32x32_02.png",
+      "sourceUrl": "https://assets.panacheproperties.com/fav/fav_32x32_02.png",
       "urls": [
-        "https://assets.lenvalproperties.com/fav/fav_32x32_02.png"
+        "https://assets.panacheproperties.com/fav/fav_32x32_02.png"
       ],
       "duplicateUrls": [],
       "kind": "image",
@@ -21174,9 +21174,9 @@
       "publicPath": "/assets/fav_32x32_03.png",
       "localPath": "public/assets/fav_32x32_03.png",
       "originalFilename": "fav_32x32_03.png",
-      "sourceUrl": "https://assets.lenvalproperties.com/fav/fav_32x32_03.png",
+      "sourceUrl": "https://assets.panacheproperties.com/fav/fav_32x32_03.png",
       "urls": [
-        "https://assets.lenvalproperties.com/fav/fav_32x32_03.png"
+        "https://assets.panacheproperties.com/fav/fav_32x32_03.png"
       ],
       "duplicateUrls": [],
       "kind": "image",
@@ -21218,9 +21218,9 @@
       "publicPath": "/assets/fav_32x32_04.png",
       "localPath": "public/assets/fav_32x32_04.png",
       "originalFilename": "fav_32x32_04.png",
-      "sourceUrl": "https://assets.lenvalproperties.com/fav/fav_32x32_04.png",
+      "sourceUrl": "https://assets.panacheproperties.com/fav/fav_32x32_04.png",
       "urls": [
-        "https://assets.lenvalproperties.com/fav/fav_32x32_04.png"
+        "https://assets.panacheproperties.com/fav/fav_32x32_04.png"
       ],
       "duplicateUrls": [],
       "kind": "image",
@@ -21262,9 +21262,9 @@
       "publicPath": "/assets/fav_32x32_05.png",
       "localPath": "public/assets/fav_32x32_05.png",
       "originalFilename": "fav_32x32_05.png",
-      "sourceUrl": "https://assets.lenvalproperties.com/fav/fav_32x32_05.png",
+      "sourceUrl": "https://assets.panacheproperties.com/fav/fav_32x32_05.png",
       "urls": [
-        "https://assets.lenvalproperties.com/fav/fav_32x32_05.png"
+        "https://assets.panacheproperties.com/fav/fav_32x32_05.png"
       ],
       "duplicateUrls": [],
       "kind": "image",
@@ -22384,9 +22384,9 @@
       "publicPath": "/assets/og.mp4",
       "localPath": "public/assets/og.mp4",
       "originalFilename": "og.mp4",
-      "sourceUrl": "https://assets.lenvalproperties.com/og.mp4",
+      "sourceUrl": "https://assets.panacheproperties.com/og.mp4",
       "urls": [
-        "https://assets.lenvalproperties.com/og.mp4"
+        "https://assets.panacheproperties.com/og.mp4"
       ],
       "duplicateUrls": [],
       "kind": "video",
@@ -22432,9 +22432,9 @@
       "publicPath": "/assets/project-j_src.mp4",
       "localPath": "public/assets/project-j_src.mp4",
       "originalFilename": "project-j_src.mp4",
-      "sourceUrl": "https://assets.lenvalproperties.com/projects/project-j_src.mp4",
+      "sourceUrl": "https://assets.panacheproperties.com/projects/project-j_src.mp4",
       "urls": [
-        "https://assets.lenvalproperties.com/projects/project-j_src.mp4"
+        "https://assets.panacheproperties.com/projects/project-j_src.mp4"
       ],
       "duplicateUrls": [],
       "kind": "video",
@@ -22479,9 +22479,9 @@
       "publicPath": "/assets/project-s_src.mp4",
       "localPath": "public/assets/project-s_src.mp4",
       "originalFilename": "project-s_src.mp4",
-      "sourceUrl": "https://assets.lenvalproperties.com/projects/project-s_src.mp4",
+      "sourceUrl": "https://assets.panacheproperties.com/projects/project-s_src.mp4",
       "urls": [
-        "https://assets.lenvalproperties.com/projects/project-s_src.mp4"
+        "https://assets.panacheproperties.com/projects/project-s_src.mp4"
       ],
       "duplicateUrls": [],
       "kind": "video",
@@ -22524,9 +22524,9 @@
       "publicPath": "/assets/repair-004-mask.png",
       "localPath": "public/assets/repair-004-mask.png",
       "originalFilename": "repair-004-mask.png",
-      "sourceUrl": "https://assets.lenvalproperties.com/sketch/repair-004-mask.png",
+      "sourceUrl": "https://assets.panacheproperties.com/sketch/repair-004-mask.png",
       "urls": [
-        "https://assets.lenvalproperties.com/sketch/repair-004-mask.png"
+        "https://assets.panacheproperties.com/sketch/repair-004-mask.png"
       ],
       "duplicateUrls": [],
       "kind": "image",
@@ -22562,9 +22562,9 @@
       "publicPath": "/assets/repair-004.png",
       "localPath": "public/assets/repair-004.png",
       "originalFilename": "repair-004.png",
-      "sourceUrl": "https://assets.lenvalproperties.com/sketch/repair-004.png",
+      "sourceUrl": "https://assets.panacheproperties.com/sketch/repair-004.png",
       "urls": [
-        "https://assets.lenvalproperties.com/sketch/repair-004.png"
+        "https://assets.panacheproperties.com/sketch/repair-004.png"
       ],
       "duplicateUrls": [],
       "kind": "image",
@@ -22600,9 +22600,9 @@
       "publicPath": "/assets/repair-058-mask.png",
       "localPath": "public/assets/repair-058-mask.png",
       "originalFilename": "repair-058-mask.png",
-      "sourceUrl": "https://assets.lenvalproperties.com/sketch/repair-058-mask.png",
+      "sourceUrl": "https://assets.panacheproperties.com/sketch/repair-058-mask.png",
       "urls": [
-        "https://assets.lenvalproperties.com/sketch/repair-058-mask.png"
+        "https://assets.panacheproperties.com/sketch/repair-058-mask.png"
       ],
       "duplicateUrls": [],
       "kind": "image",
@@ -22638,9 +22638,9 @@
       "publicPath": "/assets/repair-058.png",
       "localPath": "public/assets/repair-058.png",
       "originalFilename": "repair-058.png",
-      "sourceUrl": "https://assets.lenvalproperties.com/sketch/repair-058.png",
+      "sourceUrl": "https://assets.panacheproperties.com/sketch/repair-058.png",
       "urls": [
-        "https://assets.lenvalproperties.com/sketch/repair-058.png"
+        "https://assets.panacheproperties.com/sketch/repair-058.png"
       ],
       "duplicateUrls": [],
       "kind": "image",
@@ -23005,9 +23005,9 @@
       "publicPath": "/assets/sketch-drawing.mp4",
       "localPath": "public/assets/sketch-drawing.mp4",
       "originalFilename": "sketch-drawing.mp4",
-      "sourceUrl": "https://assets.lenvalproperties.com/sketch/sketch-drawing.mp4",
+      "sourceUrl": "https://assets.panacheproperties.com/sketch/sketch-drawing.mp4",
       "urls": [
-        "https://assets.lenvalproperties.com/sketch/sketch-drawing.mp4"
+        "https://assets.panacheproperties.com/sketch/sketch-drawing.mp4"
       ],
       "duplicateUrls": [],
       "kind": "video",
@@ -23049,9 +23049,9 @@
       "publicPath": "/assets/sketch-repair-layout.json",
       "localPath": "public/assets/sketch-repair-layout.json",
       "originalFilename": "sketch-repair-layout.json",
-      "sourceUrl": "https://assets.lenvalproperties.com/sketch/sketch-repair-layout.json",
+      "sourceUrl": "https://assets.panacheproperties.com/sketch/sketch-repair-layout.json",
       "urls": [
-        "https://assets.lenvalproperties.com/sketch/sketch-repair-layout.json"
+        "https://assets.panacheproperties.com/sketch/sketch-repair-layout.json"
       ],
       "duplicateUrls": [],
       "kind": "data",
@@ -23087,9 +23087,9 @@
       "publicPath": "/assets/tftl-logo_white.json",
       "localPath": "public/assets/tftl-logo_white.json",
       "originalFilename": "tftl-logo_white.json",
-      "sourceUrl": "https://assets.lenvalproperties.com/tftl-logo_white.json",
+      "sourceUrl": "https://assets.panacheproperties.com/tftl-logo_white.json",
       "urls": [
-        "https://assets.lenvalproperties.com/tftl-logo_white.json"
+        "https://assets.panacheproperties.com/tftl-logo_white.json"
       ],
       "duplicateUrls": [],
       "kind": "data",
@@ -23938,7 +23938,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:font"
       ],
       "lazy": false,
@@ -23955,7 +23955,7 @@
           "hover": false,
           "fontFace": true,
           "fontFamily": "Helvetica Now Display",
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -23995,7 +23995,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:font"
       ],
       "lazy": false,
@@ -24012,7 +24012,7 @@
           "hover": false,
           "fontFace": true,
           "fontFamily": "Helvetica Now Display",
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -24052,7 +24052,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:font"
       ],
       "lazy": false,
@@ -24069,7 +24069,7 @@
           "hover": false,
           "fontFace": true,
           "fontFamily": "Helvetica Now Display",
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -24109,7 +24109,7 @@
         "mobile"
       ],
       "sources": [
-        "css:lenvalproperties.webflow.shared.25fe0f737.min.css",
+        "css:panacheproperties.webflow.shared.25fe0f737.min.css",
         "network:font"
       ],
       "lazy": false,
@@ -24126,7 +24126,7 @@
           "hover": false,
           "fontFace": true,
           "fontFamily": "Financier Display",
-          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css"
+          "base": "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css"
         }
       ],
       "backgroundUsage": [],
@@ -27135,7 +27135,7 @@
   "scripts": {
     "scanned": [
       {
-        "url": "https://assets.lenvalproperties.com/ActiveFrame.js",
+        "url": "https://assets.panacheproperties.com/ActiveFrame.js",
         "bytes": 7511,
         "pages": [
           "about",
@@ -27349,7 +27349,7 @@
     ]
   },
   "cssStats": {
-    "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/lenvalproperties.webflow.shared.25fe0f737.min.css": {
+    "https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/css/panacheproperties.webflow.shared.25fe0f737.min.css": {
       "bytes": 130315,
       "keyframes": [
         "spin"
@@ -27386,7 +27386,7 @@
       "willChange": 0,
       "scrollBehavior": 1,
       "scrollTimeline": 0,
-      "file": "lenvalproperties.webflow.shared.25fe0f737.min.css"
+      "file": "panacheproperties.webflow.shared.25fe0f737.min.css"
     },
     "https://unpkg.com/lenis@1.3.21/dist/lenis.css": {
       "bytes": 513,

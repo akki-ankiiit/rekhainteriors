@@ -1,4 +1,4 @@
-# Lenval — Asset Report
+# Panache — Asset Report
 
 Generated: 2026-11-10T17:59:18+00:00. Viewports: desktop 1440×1000, mobile 390×844. Every route in `research/pages.json` was loaded at both widths, scrolled to the bottom to trigger lazy loading, and its network responses, DOM attributes, computed backgrounds and CSS `url()` references were recorded.
 
@@ -36,13 +36,13 @@ Counts of files whose source is referenced by each route (an asset can be shared
 
 | Route | Assets | Lazy | Videos | Posters | CSS/computed backgrounds | Fonts | SVG files |
 |---|---|---|---|---|---|---|---|
-| https://lenvalproperties.com/about | 94 | 0 | 4 | 3 | 16 | 5 | 30 |
-| https://lenvalproperties.com/contact | 63 | 0 | 4 | 3 | 16 | 5 | 28 |
-| https://lenvalproperties.com/ | 143 | 7 | 7 | 4 | 16 | 5 | 29 |
-| https://lenvalproperties.com/projects | 93 | 0 | 4 | 3 | 16 | 5 | 28 |
-| https://lenvalproperties.com/projects/project-j | 209 | 0 | 5 | 3 | 16 | 5 | 28 |
-| https://lenvalproperties.com/projects/project-s | 177 | 0 | 5 | 3 | 16 | 5 | 28 |
-| https://lenvalproperties.com/projects/the-den | 192 | 0 | 3 | 2 | 16 | 5 | 27 |
+| https://panacheproperties.com/about | 94 | 0 | 4 | 3 | 16 | 5 | 30 |
+| https://panacheproperties.com/contact | 63 | 0 | 4 | 3 | 16 | 5 | 28 |
+| https://panacheproperties.com/ | 143 | 7 | 7 | 4 | 16 | 5 | 29 |
+| https://panacheproperties.com/projects | 93 | 0 | 4 | 3 | 16 | 5 | 28 |
+| https://panacheproperties.com/projects/project-j | 209 | 0 | 5 | 3 | 16 | 5 | 28 |
+| https://panacheproperties.com/projects/project-s | 177 | 0 | 5 | 3 | 16 | 5 | 28 |
+| https://panacheproperties.com/projects/the-den | 192 | 0 | 3 | 2 | 16 | 5 | 27 |
 
 ## Asset manifest
 
@@ -479,17 +479,17 @@ Counts of files whose source is referenced by each route (an asset can be shared
 | A429 | `6a82d3e6ba61a2937ff62eba_project-j-aug-2026-p-800.webp` | image | variant | 131.9 KB | projects-project-j, projects-project-s | desktop, mobile |  |  | 1 | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a82d3e6ba61a2937ff62eba_project-j-aug-2026-p-800.webp` |
 | A430 | `6a82d3e6ba61a2937ff62eba_project-j-aug-2026.jpg` | image | original | 374.6 KB | projects-project-j, projects-project-s | desktop, mobile |  |  | 1 | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a82d3e6ba61a2937ff62eba_project-j-aug-2026.jpg` |
 | A431 | `6a82d3e6ba61a2937ff62eba_project-j-aug-2026.webp` | image | image | 174.5 KB | projects-project-j, projects-project-s | desktop, mobile |  |  | 1 | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a82d3e6ba61a2937ff62eba_project-j-aug-2026.webp` |
-| A432 | `6a88381a0b931013d91f079c_PRIVACY_POLICY_LENVAL.pdf` | document | image | 5.9 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_LENVAL.pdf` |
-| A433 | `6a8838267a119bbcfc8d9afa_TERMS_OF_USE_LENVAL.pdf` | document | image | 5.8 KB | about, contact, home, projects | desktop, mobile |  |  | 1 | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_LENVAL.pdf` |
+| A432 | `6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf` | document | image | 5.9 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a88381a0b931013d91f079c_PRIVACY_POLICY_PANACHE.pdf` |
+| A433 | `6a8838267a119bbcfc8d9afa_TERMS_OF_USE_PANACHE.pdf` | document | image | 5.8 KB | about, contact, home, projects | desktop, mobile |  |  | 1 | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a8838267a119bbcfc8d9afa_TERMS_OF_USE_PANACHE.pdf` |
 | A434 | `6a8c839c1d892f3111d574bc_landscape-cover_circle.svg` | svg | image | 12.0 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a8c839c1d892f3111d574bc_landscape-cover_circle.svg` |
 | A435 | `6a8c839c1d892f3111d574bd_landscape-cover_text.svg` | svg | image | 24.7 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a8c839c1d892f3111d574bd_landscape-cover_text.svg` |
-| A436 | `architecture-sketch.png` | image | image | 1.54 MB | home | desktop, mobile | yes | yes | 1 | `https://assets.lenvalproperties.com/sketch/architecture-sketch.png` |
+| A436 | `architecture-sketch.png` | image | image | 1.54 MB | home | desktop, mobile | yes | yes | 1 | `https://assets.panacheproperties.com/sketch/architecture-sketch.png` |
 | A437 | `custom-checkbox-checkmark.589d534424.svg` | svg | background | 0.2 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://d3e54v103j8qbb.cloudfront.net/static/custom-checkbox-checkmark.589d534424.svg` |
-| A438 | `fav_32x32_01.png` | image | image | 0.3 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 2 | `https://assets.lenvalproperties.com/fav/fav_32x32_01.png` |
-| A439 | `fav_32x32_02.png` | image | image | 0.3 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.lenvalproperties.com/fav/fav_32x32_02.png` |
-| A440 | `fav_32x32_03.png` | image | image | 0.6 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.lenvalproperties.com/fav/fav_32x32_03.png` |
-| A441 | `fav_32x32_04.png` | image | image | 0.6 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.lenvalproperties.com/fav/fav_32x32_04.png` |
-| A442 | `fav_32x32_05.png` | image | image | 0.6 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.lenvalproperties.com/fav/fav_32x32_05.png` |
+| A438 | `fav_32x32_01.png` | image | image | 0.3 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 2 | `https://assets.panacheproperties.com/fav/fav_32x32_01.png` |
+| A439 | `fav_32x32_02.png` | image | image | 0.3 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.panacheproperties.com/fav/fav_32x32_02.png` |
+| A440 | `fav_32x32_03.png` | image | image | 0.6 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.panacheproperties.com/fav/fav_32x32_03.png` |
+| A441 | `fav_32x32_04.png` | image | image | 0.6 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.panacheproperties.com/fav/fav_32x32_04.png` |
+| A442 | `fav_32x32_05.png` | image | image | 0.6 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.panacheproperties.com/fav/fav_32x32_05.png` |
 | A443 | `inline-144e42e7.svg` | svg | inline-svg | 0.3 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | inline DOM |
 | A444 | `inline-26d8e81c.svg` | svg | inline-svg | 0.3 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | inline DOM |
 | A445 | `inline-31920478.svg` | svg | inline-svg | 0.3 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | inline DOM |
@@ -505,13 +505,13 @@ Counts of files whose source is referenced by each route (an asset can be shared
 | A455 | `inline-d36faee3.svg` | svg | inline-svg | 3.0 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | inline DOM |
 | A456 | `inline-d80b795c.svg` | svg | inline-svg | 1.42 MB | about, contact, home, projects | desktop, mobile |  |  | 1 | inline DOM |
 | A457 | `inline-fda7b1e9.svg` | svg | inline-svg | 0.2 KB | projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | inline DOM |
-| A458 | `og.mp4` | video | og-image | 1.49 MB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.lenvalproperties.com/og.mp4` |
-| A459 | `project-j_src.mp4` | video | video | 14.78 MB | home, projects-project-j | desktop, mobile |  |  | 1 | `https://assets.lenvalproperties.com/projects/project-j_src.mp4` |
-| A460 | `project-s_src.mp4` | video | video | 14.72 MB | projects-project-s | desktop, mobile |  |  | 1 | `https://assets.lenvalproperties.com/projects/project-s_src.mp4` |
-| A461 | `repair-004-mask.png` | image | image | 1.3 KB | home | desktop, mobile | yes | yes | 1 | `https://assets.lenvalproperties.com/sketch/repair-004-mask.png` |
-| A462 | `repair-004.png` | image | image | 2.10 MB | home | desktop, mobile | yes | yes | 1 | `https://assets.lenvalproperties.com/sketch/repair-004.png` |
-| A463 | `repair-058-mask.png` | image | image | 0.8 KB | home | desktop, mobile | yes | yes | 1 | `https://assets.lenvalproperties.com/sketch/repair-058-mask.png` |
-| A464 | `repair-058.png` | image | image | 1.96 MB | home | desktop, mobile | yes | yes | 1 | `https://assets.lenvalproperties.com/sketch/repair-058.png` |
+| A458 | `og.mp4` | video | og-image | 1.49 MB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.panacheproperties.com/og.mp4` |
+| A459 | `project-j_src.mp4` | video | video | 14.78 MB | home, projects-project-j | desktop, mobile |  |  | 1 | `https://assets.panacheproperties.com/projects/project-j_src.mp4` |
+| A460 | `project-s_src.mp4` | video | video | 14.72 MB | projects-project-s | desktop, mobile |  |  | 1 | `https://assets.panacheproperties.com/projects/project-s_src.mp4` |
+| A461 | `repair-004-mask.png` | image | image | 1.3 KB | home | desktop, mobile | yes | yes | 1 | `https://assets.panacheproperties.com/sketch/repair-004-mask.png` |
+| A462 | `repair-004.png` | image | image | 2.10 MB | home | desktop, mobile | yes | yes | 1 | `https://assets.panacheproperties.com/sketch/repair-004.png` |
+| A463 | `repair-058-mask.png` | image | image | 0.8 KB | home | desktop, mobile | yes | yes | 1 | `https://assets.panacheproperties.com/sketch/repair-058-mask.png` |
+| A464 | `repair-058.png` | image | image | 1.96 MB | home | desktop, mobile | yes | yes | 1 | `https://assets.panacheproperties.com/sketch/repair-058.png` |
 | A465 | `shadow_about.webm` | video | video | 1.19 MB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_about.webm` |
 | A466 | `shadow_contact.webm` | video | video | 1.27 MB | contact | desktop, mobile |  |  | 1 | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_contact.webm` |
 | A467 | `shadow_cta.webm` | video | video | 1.34 MB | projects-project-j, projects-project-s | desktop, mobile |  |  | 1 | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_cta.webm` |
@@ -519,9 +519,9 @@ Counts of files whose source is referenced by each route (an asset can be shared
 | A469 | `shadow_leaves.webm` | video | video | 1.35 MB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm` |
 | A470 | `shadow_projects_export.webm` | video | video | 1.14 MB | about, projects | desktop, mobile |  |  | 1 | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_projects_export.webm` |
 | A471 | `shadow_services.webm` | video | video | 1.42 MB | home | desktop, mobile |  |  | 1 | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_services.webm` |
-| A472 | `sketch-drawing.mp4` | video | video | 1.70 MB | home | desktop, mobile | yes | yes | 1 | `https://assets.lenvalproperties.com/sketch/sketch-drawing.mp4` |
-| A473 | `sketch-repair-layout.json` | data | image | 4.8 KB | home | desktop, mobile | yes | yes | 1 | `https://assets.lenvalproperties.com/sketch/sketch-repair-layout.json` |
-| A474 | `tftl-logo_white.json` | data | image | 754.4 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.lenvalproperties.com/tftl-logo_white.json` |
+| A472 | `sketch-drawing.mp4` | video | video | 1.70 MB | home | desktop, mobile | yes | yes | 1 | `https://assets.panacheproperties.com/sketch/sketch-drawing.mp4` |
+| A473 | `sketch-repair-layout.json` | data | image | 4.8 KB | home | desktop, mobile | yes | yes | 1 | `https://assets.panacheproperties.com/sketch/sketch-repair-layout.json` |
+| A474 | `tftl-logo_white.json` | data | image | 754.4 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `https://assets.panacheproperties.com/tftl-logo_white.json` |
 | A475 | `webflow-badge-icon-d2.89e12c322e.svg` | svg | js-ref | 0.4 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den |  |  |  | 1 | `https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-icon-d2.89e12c322e.svg` |
 | A476 | `webflow-badge-text-d2.c82cec3b78.svg` | svg | js-ref | 9.7 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den |  |  |  | 1 | `https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-text-d2.c82cec3b78.svg` |
 | A477 | `webflow-icons.ttf` | font | font | 1.8 KB | about, contact, home, projects, projects-project-j, projects-project-s, projects-the-den | desktop, mobile |  |  | 1 | `embedded:9a50821b46158c264ae8c3bac28c40e317f9ab2b7c5c45b00c7574c7724665c4` |
@@ -982,7 +982,7 @@ All probes:
 | `6a7f7f8d8121287c482aced6_project-s-9-p-800.webp` | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a7f814c174edb2c4f475306_project-s-9-p-800.webp` |
 | `6a7f7f8d8121287c482aced6_project-s-9.jpg` | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a7f814c174edb2c4f475306_project-s-9.jpg` |
 | `6a7f7f8d8121287c482aced6_project-s-9.webp` | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a7f814c174edb2c4f475306_project-s-9.webp` |
-| `fav_32x32_01.png` | `https://assets.lenvalproperties.com/fav/fav_32x32_06.png` |
+| `fav_32x32_01.png` | `https://assets.panacheproperties.com/fav/fav_32x32_06.png` |
 
 Filename collisions with different content are stored with a `__<sha8>` suffix; collisions found: 0.
 
@@ -1001,7 +1001,7 @@ Scripts (JS is scanned for asset URLs, not stored as assets):
 
 | Script | Scanned | Asset refs found |
 |---|---|---|
-| `https://assets.lenvalproperties.com/ActiveFrame.js` | yes | 0 |
+| `https://assets.panacheproperties.com/ActiveFrame.js` | yes | 0 |
 | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/js/webflow.a0aa6ca1.b7683852b8a60d8e.js` | yes | 2 |
 | `https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=69e0bb41d2ab22009f0e60c1` | yes | 0 |
 | `https://assets.slater.app/slater/19858/59707.js?v=1.0` | no (third-party, not scanned) | - |
@@ -1026,18 +1026,18 @@ Scripts (JS is scanned for asset URLs, not stored as assets):
 | contact | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp` | yes | yes | yes | yes | auto | 0×0 |
 | contact | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_contact.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a013ddfbd98b181a30de43c_shadow_contact_01.webp` | no | yes | yes | yes | auto | 1440×1000 |
 | home | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp` | yes | yes | yes | yes | auto | 0×0 |
-| home | desktop | `video.video` | `https://assets.lenvalproperties.com/projects/project-j_src.mp4` | - | no | yes | yes | yes | auto | 1440×1000 |
+| home | desktop | `video.video` | `https://assets.panacheproperties.com/projects/project-j_src.mp4` | - | no | yes | yes | yes | auto | 1440×1000 |
 | home | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_home.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a014a5243ae1a46dba69ca2_shadow_home_01.webp` | no | yes | yes | yes | auto | 1440×790 |
 | home | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_services.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a0143cf42fe49cfaaf561cb_shadow_services_01.webp` | no | yes | yes | yes | auto | 1440×671 |
-| home | mobile | `video` | `https://assets.lenvalproperties.com/sketch/sketch-drawing.mp4` | - | no | yes | no | yes | auto | 0×0 |
+| home | mobile | `video` | `https://assets.panacheproperties.com/sketch/sketch-drawing.mp4` | - | no | yes | no | yes | auto | 0×0 |
 | projects | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp` | yes | yes | yes | yes | auto | 0×0 |
 | projects | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_projects_export.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01267b2163cef7bb84d342_shadow_projects_01.webp` | no | yes | yes | yes | auto | 1440×1000 |
 | projects-project-j | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp` | yes | yes | yes | yes | auto | 0×0 |
-| projects-project-j | desktop | `video.video` | `https://assets.lenvalproperties.com/projects/project-j_src.mp4` | - | no | yes | yes | yes | auto | 466×233 |
+| projects-project-j | desktop | `video.video` | `https://assets.panacheproperties.com/projects/project-j_src.mp4` | - | no | yes | yes | yes | auto | 466×233 |
 | projects-project-j | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_cta.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a0139ebd598c0a9b7f0da09_shadow_cta_01.webp` | no | yes | yes | yes | auto | 1440×1000 |
 | projects-project-j | desktop | `video.video.contain` | `` | - | no | yes | yes | yes | none | 0×0 |
 | projects-project-s | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp` | yes | yes | yes | yes | auto | 0×0 |
-| projects-project-s | desktop | `video.video` | `https://assets.lenvalproperties.com/projects/project-s_src.mp4` | - | no | yes | yes | yes | auto | 466×233 |
+| projects-project-s | desktop | `video.video` | `https://assets.panacheproperties.com/projects/project-s_src.mp4` | - | no | yes | yes | yes | auto | 466×233 |
 | projects-project-s | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_cta.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a0139ebd598c0a9b7f0da09_shadow_cta_01.webp` | no | yes | yes | yes | auto | 1440×1000 |
 | projects-project-s | desktop | `video.video.contain` | `` | - | no | yes | yes | yes | none | 0×0 |
 | projects-the-den | desktop | `video.video.h-auto` | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm` | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp` | yes | yes | yes | yes | auto | 0×0 |
@@ -1127,3 +1127,22 @@ Icons: the site uses the `webflow-icons` font family (see Fonts) plus the SVG fi
 - The one failed download is Webflow's plugin placeholder SVG (`cdn.prod.website-files.com/plugins/...`), which returns 403. It is a platform placeholder and is not part of the design.
 - Scripts and stylesheets are used to find references only; they are not part of `public/assets/`.
 - Inline SVG files are stored as `inline-<sha8>.svg` because they have no CDN filename; their DOM selectors and pages are in the manifest.
+
+## Addendum (2026-11-11): /projects/project-g
+
+Route found after the original crawl (sitemap.xml lists it; the crawl did not visit it). Captured with Playwright at 1440×900 and 390×844, and static HTML via curl.
+
+Media referenced by the rendered DOM (desktop; mobile is the same set):
+
+| Role | URL (as rendered) | Status |
+|---|---|---|
+| Landscape cover text SVG | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a8c839c1d892f3111d574bd_landscape-cover_text.svg` | in `public/assets/` as `6a8c839c1d892f3111d574bd_landscape-cover_text.svg` (already listed in the inline/landscape set, verify) |
+| Landscape cover circle SVG | `…/6a8c839c1d892f3111d574bc_landscape-cover_circle.svg` | verify presence |
+| Hero image | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/69f7d29f3fc5f681b08f23eb_img22%201-p-1600.webp` | in `public/assets/` as `69f7d29f3fc5f681b08f23eb_img22 1-p-1600.webp` (dist build also has `69f7d29f3fc5f681b08f23eb_img22 1-p-800.webp`) |
+| Next-project image | `https://cdn.prod.website-files.com/69e15aa1d45aa73e62a536a8/6a7782f206fed1a5421f33b9_project-s-7-p-1600.webp` | shared with project-s; in `public/assets/` |
+| Hero video poster | `https://cdn.prod.website-files.com/69e0bb41d2ab22009f0e60c1/6a01262c1c587d087a9ea11b_shadow_leaves_01.webp` | shared shadow poster |
+| Shadow video | `https://pub-4c2c1f81870544708aa5a84832afaf3d.r2.dev/shadows/shadow_leaves.webm` | **ERR_ABORTED** in the Project G capture (a retry of the same file from the original crawl is already in `public/assets/shadow_leaves.webm`). |
+| Hero video element `src` | `https://panacheproperties.com/projects/project-g` | **Not a media file.** The `<video>` points to the page URL; flagged UNVERIFIED for original behaviour. |
+| Placeholder SVG | `https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg` | **ERR_BLOCKED_BY_ORB** (same platform placeholder as the 403 failure above). Not part of the design. |
+
+Raw evidence: `research/raw/capture/projects-project-g-desktop-mobile.json`, `research/raw/html/projects-project-g-*.html`, `screenshots/original/{desktop,mobile}/projects-project-g-full.png`.

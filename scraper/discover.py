@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 from playwright.async_api import async_playwright
 
-BASE = "https://lenvalproperties.com"
+BASE = "https://panacheproperties.com"
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "research"
 OUT.mkdir(exist_ok=True)

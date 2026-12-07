@@ -1,0 +1,2018 @@
+{
+ "desktop /": {
+  "compared": 86,
+  "onlyOriginal": [],
+  "onlyLocal": [
+   "scrolltoexplore#1"
+  ],
+  "diffs": [
+   {
+    "el": "Learnmore#1",
+    "top": [
+     1601,
+     1569
+    ]
+   },
+   {
+    "el": "Learnmore#2",
+    "top": [
+     9589,
+     9557
+    ]
+   },
+   {
+    "el": "Learnmore#3",
+    "top": [
+     10525,
+     10493
+    ]
+   },
+   {
+    "el": "1.0#1",
+    "top": [
+     10677,
+     10645
+    ]
+   },
+   {
+    "el": "TheOpportunity#1",
+    "top": [
+     10677,
+     10645
+    ]
+   },
+   {
+    "el": "2.0#1",
+    "top": [
+     10705,
+     10673
+    ]
+   },
+   {
+    "el": "InvestmentAnalysis#1",
+    "top": [
+     10705,
+     10673
+    ]
+   },
+   {
+    "el": "3.0#1",
+    "top": [
+     10734,
+     10702
+    ]
+   },
+   {
+    "el": "ThePartners#1",
+    "top": [
+     10734,
+     10702
+    ]
+   },
+   {
+    "el": "4.0#1",
+    "top": [
+     10763,
+     10731
+    ]
+   },
+   {
+    "el": "ProjectManagement#1",
+    "top": [
+     10763,
+     10731
+    ]
+   },
+   {
+    "el": "5.0#1",
+    "top": [
+     10792,
+     10760
+    ]
+   },
+   {
+    "el": "SaleExecution#1",
+    "top": [
+     10792,
+     10760
+    ]
+   },
+   {
+    "el": "Let\u2019sTalk#2",
+    "top": [
+     11089,
+     11057
+    ]
+   },
+   {
+    "el": "Let\u2019sTalk#3",
+    "top": [
+     11764,
+     11732
+    ]
+   },
+   {
+    "el": "Explore#1",
+    "top": [
+     12915,
+     12883
+    ]
+   },
+   {
+    "el": "Home#1",
+    "top": [
+     12915,
+     12883
+    ]
+   },
+   {
+    "el": "Home#2",
+    "top": [
+     12915,
+     12883
+    ]
+   },
+   {
+    "el": "Aboutus#2",
+    "top": [
+     12951,
+     12919
+    ]
+   },
+   {
+    "el": "Aboutus#3",
+    "top": [
+     12951,
+     12919
+    ]
+   },
+   {
+    "el": "Projects#2",
+    "top": [
+     12987,
+     12955
+    ]
+   },
+   {
+    "el": "Projects#3",
+    "top": [
+     12987,
+     12955
+    ]
+   },
+   {
+    "el": "Contact#2",
+    "top": [
+     13023,
+     12991
+    ]
+   },
+   {
+    "el": "Contact#3",
+    "top": [
+     13023,
+     12991
+    ]
+   },
+   {
+    "el": "PanacheProperties#1",
+    "top": [
+     12915,
+     12883
+    ]
+   }
+  ],
+  "diffCount": 42
+ },
+ "desktop /about": {
+  "compared": 61,
+  "onlyOriginal": [],
+  "onlyLocal": [
+   "scrolltoexplore#1",
+   "AtPanache,wealsoprovidead#1",
+   "AtPanache,weworkalongside#1"
+  ],
+  "diffs": [
+   {
+    "el": "ADeveloperBuildingForGen#1",
+    "h": [
+     173,
+     86
+    ],
+    "top": [
+     364,
+     407
+    ]
+   },
+   {
+    "el": "BegintheConversation#1",
+    "top": [
+     4286,
+     4254
+    ]
+   },
+   {
+    "el": "Let\u2019sTalk#2",
+    "top": [
+     5212,
+     5180
+    ]
+   },
+   {
+    "el": "Explore#1",
+    "top": [
+     6363,
+     6331
+    ]
+   },
+   {
+    "el": "Home#1",
+    "top": [
+     6363,
+     6331
+    ]
+   },
+   {
+    "el": "Home#2",
+    "top": [
+     6363,
+     6331
+    ]
+   },
+   {
+    "el": "Aboutus#2",
+    "top": [
+     6399,
+     6367
+    ]
+   },
+   {
+    "el": "Aboutus#3",
+    "top": [
+     6399,
+     6367
+    ]
+   },
+   {
+    "el": "Projects#2",
+    "top": [
+     6435,
+     6403
+    ]
+   },
+   {
+    "el": "Projects#3",
+    "top": [
+     6435,
+     6403
+    ]
+   },
+   {
+    "el": "Contact#2",
+    "top": [
+     6471,
+     6439
+    ]
+   },
+   {
+    "el": "Contact#3",
+    "top": [
+     6471,
+     6439
+    ]
+   },
+   {
+    "el": "PanacheProperties#1",
+    "top": [
+     6363,
+     6331
+    ]
+   },
+   {
+    "el": "M.#1",
+    "top": [
+     6392,
+     6360
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#1",
+    "top": [
+     6393,
+     6361
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#2",
+    "top": [
+     6393,
+     6361
+    ]
+   },
+   {
+    "el": "Panachegroup#1",
+    "top": [
+     6363,
+     6331
+    ]
+   },
+   {
+    "el": "M.#2",
+    "top": [
+     6392,
+     6360
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#3",
+    "top": [
+     6393,
+     6361
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#4",
+    "top": [
+     6393,
+     6361
+    ]
+   },
+   {
+    "el": "\u00a92026.#1",
+    "top": [
+     6694,
+     6662
+    ]
+   },
+   {
+    "el": "Panachegroup.Allrightsres#1",
+    "top": [
+     6694,
+     6662
+    ]
+   },
+   {
+    "el": "PrivacypolicyPrivacypoli#1",
+    "w": [
+     80,
+     77
+    ],
+    "top": [
+     6694,
+     6662
+    ]
+   },
+   {
+    "el": "Privacypolicy#1",
+    "w": [
+     80,
+     77
+    ],
+    "top": [
+     6694,
+     6662
+    ]
+   },
+   {
+    "el": ",#1",
+    "x": [
+     808,
+     804
+    ],
+    "top": [
+     6694,
+     6662
+    ]
+   }
+  ],
+  "diffCount": 30
+ },
+ "desktop /projects": {
+  "compared": 57,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [
+   {
+    "el": "Let\u2019sTalk#2",
+    "top": [
+     4829,
+     4797
+    ]
+   },
+   {
+    "el": "Explore#1",
+    "top": [
+     5980,
+     5948
+    ]
+   },
+   {
+    "el": "Home#1",
+    "top": [
+     5980,
+     5948
+    ]
+   },
+   {
+    "el": "Home#2",
+    "top": [
+     5980,
+     5948
+    ]
+   },
+   {
+    "el": "Aboutus#2",
+    "top": [
+     6016,
+     5984
+    ]
+   },
+   {
+    "el": "Aboutus#3",
+    "top": [
+     6016,
+     5984
+    ]
+   },
+   {
+    "el": "Projects#2",
+    "top": [
+     6052,
+     6020
+    ]
+   },
+   {
+    "el": "Projects#3",
+    "top": [
+     6052,
+     6020
+    ]
+   },
+   {
+    "el": "Contact#2",
+    "top": [
+     6088,
+     6056
+    ]
+   },
+   {
+    "el": "Contact#3",
+    "top": [
+     6088,
+     6056
+    ]
+   },
+   {
+    "el": "PanacheProperties#1",
+    "top": [
+     5980,
+     5948
+    ]
+   },
+   {
+    "el": "M.#1",
+    "top": [
+     6009,
+     5977
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#1",
+    "top": [
+     6010,
+     5978
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#2",
+    "top": [
+     6010,
+     5978
+    ]
+   },
+   {
+    "el": "Panachegroup#1",
+    "top": [
+     5980,
+     5948
+    ]
+   },
+   {
+    "el": "M.#2",
+    "top": [
+     6009,
+     5977
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#3",
+    "top": [
+     6010,
+     5978
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#4",
+    "top": [
+     6010,
+     5978
+    ]
+   },
+   {
+    "el": "\u00a92026.#1",
+    "top": [
+     6312,
+     6280
+    ]
+   },
+   {
+    "el": "Panachegroup.Allrightsres#1",
+    "top": [
+     6312,
+     6280
+    ]
+   },
+   {
+    "el": "PrivacypolicyPrivacypoli#1",
+    "w": [
+     80,
+     77
+    ],
+    "top": [
+     6312,
+     6280
+    ]
+   },
+   {
+    "el": "Privacypolicy#1",
+    "w": [
+     80,
+     77
+    ],
+    "top": [
+     6312,
+     6280
+    ]
+   },
+   {
+    "el": ",#1",
+    "x": [
+     808,
+     804
+    ],
+    "top": [
+     6312,
+     6280
+    ]
+   },
+   {
+    "el": "TermsofUseTermsofUse#1",
+    "x": [
+     817,
+     813
+    ],
+    "top": [
+     6312,
+     6280
+    ]
+   },
+   {
+    "el": "TermsofUse#1",
+    "x": [
+     817,
+     813
+    ],
+    "top": [
+     6312,
+     6280
+    ]
+   }
+  ],
+  "diffCount": 28
+ },
+ "desktop /contact": {
+  "compared": 43,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [
+   {
+    "el": "Explore#1",
+    "top": [
+     1092,
+     1180
+    ]
+   },
+   {
+    "el": "Home#1",
+    "top": [
+     1092,
+     1180
+    ]
+   },
+   {
+    "el": "Home#2",
+    "top": [
+     1092,
+     1180
+    ]
+   },
+   {
+    "el": "Aboutus#2",
+    "top": [
+     1128,
+     1216
+    ]
+   },
+   {
+    "el": "Aboutus#3",
+    "top": [
+     1128,
+     1216
+    ]
+   },
+   {
+    "el": "Projects#2",
+    "top": [
+     1164,
+     1252
+    ]
+   },
+   {
+    "el": "Projects#3",
+    "top": [
+     1164,
+     1252
+    ]
+   },
+   {
+    "el": "Contact#2",
+    "top": [
+     1200,
+     1288
+    ]
+   },
+   {
+    "el": "Contact#3",
+    "top": [
+     1200,
+     1288
+    ]
+   },
+   {
+    "el": "PanacheProperties#1",
+    "top": [
+     1092,
+     1180
+    ]
+   },
+   {
+    "el": "M.#1",
+    "top": [
+     1121,
+     1209
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#2",
+    "top": [
+     1122,
+     1210
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#3",
+    "top": [
+     1122,
+     1210
+    ]
+   },
+   {
+    "el": "Panachegroup#1",
+    "top": [
+     1092,
+     1180
+    ]
+   },
+   {
+    "el": "M.#2",
+    "top": [
+     1121,
+     1209
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#4",
+    "top": [
+     1122,
+     1210
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#5",
+    "top": [
+     1122,
+     1210
+    ]
+   },
+   {
+    "el": "\u00a92026.#1",
+    "top": [
+     1495,
+     1511
+    ]
+   },
+   {
+    "el": "Panachegroup.Allrightsres#1",
+    "top": [
+     1495,
+     1511
+    ]
+   },
+   {
+    "el": "PrivacypolicyPrivacypoli#1",
+    "w": [
+     80,
+     77
+    ],
+    "top": [
+     1495,
+     1511
+    ]
+   },
+   {
+    "el": "Privacypolicy#1",
+    "w": [
+     80,
+     77
+    ],
+    "top": [
+     1495,
+     1511
+    ]
+   },
+   {
+    "el": ",#1",
+    "x": [
+     808,
+     804
+    ],
+    "top": [
+     1495,
+     1511
+    ]
+   },
+   {
+    "el": "TermsofUseTermsofUse#1",
+    "x": [
+     817,
+     813
+    ],
+    "top": [
+     1495,
+     1511
+    ]
+   },
+   {
+    "el": "TermsofUse#1",
+    "x": [
+     817,
+     813
+    ],
+    "top": [
+     1495,
+     1511
+    ]
+   },
+   {
+    "el": "Madeby#1",
+    "top": [
+     1495,
+     1511
+    ]
+   }
+  ],
+  "diffCount": 27
+ },
+ "desktop /projects/project-j": {
+  "compared": 77,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [
+   {
+    "el": "Viewgallery#1",
+    "top": [
+     6069,
+     6085
+    ]
+   },
+   {
+    "el": "Q32026#1",
+    "x": [
+     206,
+     134
+    ],
+    "top": [
+     10138,
+     10154
+    ]
+   },
+   {
+    "el": "Theplotisreadyforconstru#1",
+    "x": [
+     206,
+     134
+    ],
+    "top": [
+     10484,
+     10500
+    ]
+   },
+   {
+    "el": "InterestedtoLearnmore?Le#1",
+    "x": [
+     7,
+     -100
+    ],
+    "w": [
+     1426,
+     1639
+    ],
+    "h": [
+     900,
+     1035
+    ],
+    "top": [
+     11989,
+     11976
+    ]
+   },
+   {
+    "el": "Let\u2019sTalk#2",
+    "x": [
+     1248,
+     1327
+    ],
+    "w": [
+     185,
+     212
+    ],
+    "h": [
+     43,
+     50
+    ],
+    "top": [
+     12418,
+     12469
+    ]
+   }
+  ],
+  "diffCount": 5
+ },
+ "desktop /projects/project-s": {
+  "compared": 75,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [
+   {
+    "el": "Viewgallery#1",
+    "top": [
+     6497,
+     6513
+    ]
+   },
+   {
+    "el": "Q32026#1",
+    "x": [
+     206,
+     134
+    ],
+    "top": [
+     10566,
+     10582
+    ]
+   },
+   {
+    "el": "Theplotisreadyforconstru#1",
+    "x": [
+     206,
+     134
+    ],
+    "top": [
+     10911,
+     10927
+    ]
+   },
+   {
+    "el": "InterestedtoLearnmore?Le#1",
+    "x": [
+     7,
+     -100
+    ],
+    "w": [
+     1426,
+     1639
+    ],
+    "h": [
+     900,
+     1035
+    ],
+    "top": [
+     12417,
+     12404
+    ]
+   },
+   {
+    "el": "Let\u2019sTalk#2",
+    "x": [
+     1248,
+     1327
+    ],
+    "w": [
+     185,
+     212
+    ],
+    "h": [
+     43,
+     50
+    ],
+    "top": [
+     12846,
+     12896
+    ]
+   }
+  ],
+  "diffCount": 5
+ },
+ "desktop /projects/the-den": {
+  "compared": 39,
+  "onlyOriginal": [
+   "00:00#1",
+   "Theofficeevokesthegravit#1",
+   "Themodernexecutiveoffice#1",
+   "Viewgallery#3",
+   "Allprojects#1",
+   "Allprojects#2",
+   "JubailIsland,AbuDhabi#2",
+   "ProjectJ#1",
+   "Allprojects#3",
+   "Next#3"
+  ],
+  "onlyLocal": [
+   "15:36#1"
+  ],
+  "diffs": [
+   {
+    "el": "TheDen#1",
+    "h": [
+     43,
+     50
+    ]
+   },
+   {
+    "el": "AtPanache,whenweimaginean#1",
+    "top": [
+     5662,
+     2172
+    ]
+   },
+   {
+    "el": "AhmedM.AlFahim#1",
+    "top": [
+     6116,
+     2626
+    ]
+   },
+   {
+    "el": "Founder,PanacheGroup#1",
+    "top": [
+     6130,
+     2640
+    ]
+   },
+   {
+    "el": "What'sInside#1",
+    "top": [
+     6375,
+     5664
+    ]
+   },
+   {
+    "el": "Theboardroomcombinesfull#1",
+    "top": [
+     6993,
+     6281
+    ]
+   },
+   {
+    "el": "Viewgallery#1",
+    "top": [
+     7095,
+     6400
+    ]
+   },
+   {
+    "el": "Viewgallery#2",
+    "x": [
+     1087,
+     -18
+    ],
+    "w": [
+     70,
+     35
+    ],
+    "h": [
+     14,
+     7
+    ],
+    "top": [
+     7095,
+     -4
+    ]
+   },
+   {
+    "el": "BoardRoom#1",
+    "h": [
+     43,
+     50
+    ],
+    "top": [
+     7183,
+     6472
+    ]
+   },
+   {
+    "el": "TheOffice#1",
+    "h": [
+     43,
+     50
+    ],
+    "top": [
+     8083,
+     7372
+    ]
+   },
+   {
+    "el": "ExecutiveLounge#1",
+    "h": [
+     43,
+     50
+    ],
+    "top": [
+     8983,
+     8272
+    ]
+   },
+   {
+    "el": "Next#1",
+    "h": [
+     43,
+     50
+    ],
+    "top": [
+     10336,
+     9625
+    ]
+   },
+   {
+    "el": "JubailIsland,AbuDhabi#1",
+    "top": [
+     10307,
+     9596
+    ]
+   },
+   {
+    "el": "ProjectS#1",
+    "h": [
+     43,
+     50
+    ],
+    "top": [
+     10336,
+     9625
+    ]
+   },
+   {
+    "el": "Next#2",
+    "fs": [
+     "57.6px",
+     "9.9px"
+    ],
+    "lh": [
+     "43.2px",
+     "14.355px"
+    ],
+    "ls": [
+     "-1.8432px",
+     "-0.0792px"
+    ],
+    "ff": [
+     "\"Financier Display\"",
+     "\"Helvetica Now Display\""
+    ],
+    "col": [
+     "rgb(33, 26, 25)",
+     "rgb(255, 255, 255)"
+    ],
+    "x": [
+     7,
+     -6
+    ],
+    "w": [
+     96,
+     13
+    ],
+    "h": [
+     43,
+     7
+    ],
+    "top": [
+     11236,
+     -4
+    ]
+   }
+  ],
+  "diffCount": 15
+ },
+ "desktop /projects/project-g": {
+  "compared": 23,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [],
+  "diffCount": 0
+ },
+ "mobile /": {
+  "compared": 74,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [
+   {
+    "el": "Learnmore#1",
+    "top": [
+     1662,
+     1665
+    ]
+   },
+   {
+    "el": "Learnmore#2",
+    "top": [
+     4649,
+     4652
+    ]
+   },
+   {
+    "el": "CreatingGenerationalSpac#1",
+    "h": [
+     91,
+     63
+    ]
+   },
+   {
+    "el": "Learnmore#3",
+    "top": [
+     5437,
+     5440
+    ]
+   },
+   {
+    "el": "1.0#1",
+    "col": [
+     "rgba(33, 26, 25, 0.996)",
+     "rgb(33, 26, 25)"
+    ],
+    "top": [
+     5681,
+     5684
+    ]
+   },
+   {
+    "el": "TheOpportunity#1",
+    "col": [
+     "rgba(33, 26, 25, 0.996)",
+     "rgb(33, 26, 25)"
+    ],
+    "top": [
+     5681,
+     5684
+    ]
+   },
+   {
+    "el": "2.0#1",
+    "top": [
+     5709,
+     5712
+    ]
+   },
+   {
+    "el": "InvestmentAnalysis#1",
+    "top": [
+     5709,
+     5712
+    ]
+   },
+   {
+    "el": "3.0#1",
+    "top": [
+     5736,
+     5739
+    ]
+   },
+   {
+    "el": "ThePartners#1",
+    "top": [
+     5736,
+     5739
+    ]
+   },
+   {
+    "el": "4.0#1",
+    "top": [
+     5764,
+     5767
+    ]
+   },
+   {
+    "el": "ProjectManagement#1",
+    "top": [
+     5764,
+     5767
+    ]
+   },
+   {
+    "el": "5.0#1",
+    "top": [
+     5792,
+     5795
+    ]
+   },
+   {
+    "el": "SaleExecution#1",
+    "top": [
+     5792,
+     5795
+    ]
+   },
+   {
+    "el": "Let\u2019sTalk#1",
+    "top": [
+     5952,
+     5955
+    ]
+   },
+   {
+    "el": "Let\u2019sTalk#2",
+    "top": [
+     6692,
+     6695
+    ]
+   },
+   {
+    "el": "Home#1",
+    "top": [
+     7241,
+     7244
+    ]
+   },
+   {
+    "el": "Home#2",
+    "top": [
+     7241,
+     7244
+    ]
+   },
+   {
+    "el": "Aboutus#1",
+    "top": [
+     7265,
+     7268
+    ]
+   },
+   {
+    "el": "Aboutus#2",
+    "top": [
+     7265,
+     7268
+    ]
+   },
+   {
+    "el": "Projects#1",
+    "top": [
+     7289,
+     7292
+    ]
+   },
+   {
+    "el": "Projects#2",
+    "top": [
+     7289,
+     7292
+    ]
+   },
+   {
+    "el": "Contact#1",
+    "top": [
+     7314,
+     7317
+    ]
+   },
+   {
+    "el": "Contact#2",
+    "top": [
+     7314,
+     7317
+    ]
+   },
+   {
+    "el": "PanacheProperties#1",
+    "top": [
+     7241,
+     7244
+    ]
+   }
+  ],
+  "diffCount": 42
+ },
+ "mobile /about": {
+  "compared": 53,
+  "onlyOriginal": [
+   "Weidentifyexceptionalloc#1",
+   "AtPanache,wealsoprovidead#1",
+   "AtPanache,weworkalongside#1"
+  ],
+  "onlyLocal": [
+   "scrolltoexplore#1"
+  ],
+  "diffs": [
+   {
+    "el": "ADeveloperBuildingForGen#1",
+    "h": [
+     111,
+     56
+    ],
+    "top": [
+     354,
+     382
+    ]
+   },
+   {
+    "el": "EndtoEndLuxuryDevelopmen#1",
+    "w": [
+     288,
+     285
+    ]
+   },
+   {
+    "el": "StrategicPartnerships#1",
+    "w": [
+     187,
+     183
+    ]
+   },
+   {
+    "el": "BegintheConversation#1",
+    "top": [
+     2174,
+     2177
+    ]
+   },
+   {
+    "el": "Let\u2019sTalk#1",
+    "top": [
+     2835,
+     2838
+    ]
+   },
+   {
+    "el": "Home#1",
+    "top": [
+     3384,
+     3387
+    ]
+   },
+   {
+    "el": "Home#2",
+    "top": [
+     3384,
+     3387
+    ]
+   },
+   {
+    "el": "Aboutus#1",
+    "top": [
+     3408,
+     3411
+    ]
+   },
+   {
+    "el": "Aboutus#2",
+    "top": [
+     3408,
+     3411
+    ]
+   },
+   {
+    "el": "Projects#1",
+    "top": [
+     3433,
+     3436
+    ]
+   },
+   {
+    "el": "Projects#2",
+    "top": [
+     3433,
+     3436
+    ]
+   },
+   {
+    "el": "Contact#1",
+    "top": [
+     3457,
+     3460
+    ]
+   },
+   {
+    "el": "Contact#2",
+    "top": [
+     3457,
+     3460
+    ]
+   },
+   {
+    "el": "PanacheProperties#1",
+    "top": [
+     3384,
+     3387
+    ]
+   },
+   {
+    "el": "M.#1",
+    "top": [
+     3412,
+     3415
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#1",
+    "top": [
+     3412,
+     3415
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#2",
+    "top": [
+     3412,
+     3415
+    ]
+   },
+   {
+    "el": "Panachegroup#1",
+    "top": [
+     3453,
+     3456
+    ]
+   },
+   {
+    "el": "M.#2",
+    "top": [
+     3481,
+     3484
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#3",
+    "top": [
+     3481,
+     3484
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#4",
+    "top": [
+     3481,
+     3484
+    ]
+   },
+   {
+    "el": "\u00a92026.#1",
+    "top": [
+     3714,
+     3717
+    ]
+   },
+   {
+    "el": "Panachegroup.Allrightsres#1",
+    "top": [
+     3728,
+     3731
+    ]
+   },
+   {
+    "el": "PrivacypolicyPrivacypoli#1",
+    "top": [
+     3756,
+     3759
+    ]
+   },
+   {
+    "el": "Privacypolicy#1",
+    "top": [
+     3756,
+     3759
+    ]
+   }
+  ],
+  "diffCount": 31
+ },
+ "mobile /projects": {
+  "compared": 45,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [
+   {
+    "el": "Let\u2019sTalk#1",
+    "top": [
+     2772,
+     2775
+    ]
+   },
+   {
+    "el": "Home#1",
+    "top": [
+     3320,
+     3323
+    ]
+   },
+   {
+    "el": "Home#2",
+    "top": [
+     3320,
+     3323
+    ]
+   },
+   {
+    "el": "Aboutus#1",
+    "top": [
+     3345,
+     3348
+    ]
+   },
+   {
+    "el": "Aboutus#2",
+    "top": [
+     3345,
+     3348
+    ]
+   },
+   {
+    "el": "Projects#1",
+    "top": [
+     3369,
+     3372
+    ]
+   },
+   {
+    "el": "Projects#2",
+    "top": [
+     3369,
+     3372
+    ]
+   },
+   {
+    "el": "Contact#1",
+    "top": [
+     3393,
+     3396
+    ]
+   },
+   {
+    "el": "Contact#2",
+    "top": [
+     3393,
+     3396
+    ]
+   },
+   {
+    "el": "PanacheProperties#1",
+    "top": [
+     3320,
+     3323
+    ]
+   },
+   {
+    "el": "M.#1",
+    "top": [
+     3348,
+     3351
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#1",
+    "top": [
+     3348,
+     3351
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#2",
+    "top": [
+     3348,
+     3351
+    ]
+   },
+   {
+    "el": "Panachegroup#1",
+    "top": [
+     3390,
+     3393
+    ]
+   },
+   {
+    "el": "M.#2",
+    "top": [
+     3418,
+     3421
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#3",
+    "top": [
+     3418,
+     3421
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#4",
+    "top": [
+     3418,
+     3421
+    ]
+   },
+   {
+    "el": "\u00a92026.#1",
+    "top": [
+     3651,
+     3654
+    ]
+   },
+   {
+    "el": "Panachegroup.Allrightsres#1",
+    "top": [
+     3665,
+     3668
+    ]
+   },
+   {
+    "el": "PrivacypolicyPrivacypoli#1",
+    "top": [
+     3692,
+     3695
+    ]
+   },
+   {
+    "el": "Privacypolicy#1",
+    "top": [
+     3692,
+     3695
+    ]
+   },
+   {
+    "el": ",#1",
+    "top": [
+     3692,
+     3695
+    ]
+   },
+   {
+    "el": "TermsofUseTermsofUse#1",
+    "top": [
+     3692,
+     3695
+    ]
+   },
+   {
+    "el": "TermsofUse#1",
+    "top": [
+     3692,
+     3695
+    ]
+   },
+   {
+    "el": "Madeby#1",
+    "top": [
+     3692,
+     3695
+    ]
+   }
+  ],
+  "diffCount": 27
+ },
+ "mobile /contact": {
+  "compared": 36,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [
+   {
+    "el": "WeLookForwardtoPartnerin#1",
+    "h": [
+     49,
+     24
+    ]
+   },
+   {
+    "el": "Let\u2019sTalk#1",
+    "top": [
+     795,
+     811
+    ]
+   },
+   {
+    "el": "Home#1",
+    "top": [
+     886,
+     902
+    ]
+   },
+   {
+    "el": "Home#2",
+    "top": [
+     886,
+     902
+    ]
+   },
+   {
+    "el": "Aboutus#1",
+    "top": [
+     910,
+     926
+    ]
+   },
+   {
+    "el": "Aboutus#2",
+    "top": [
+     910,
+     926
+    ]
+   },
+   {
+    "el": "Projects#1",
+    "top": [
+     935,
+     951
+    ]
+   },
+   {
+    "el": "Projects#2",
+    "top": [
+     935,
+     951
+    ]
+   },
+   {
+    "el": "Contact#1",
+    "top": [
+     959,
+     975
+    ]
+   },
+   {
+    "el": "Contact#2",
+    "top": [
+     959,
+     975
+    ]
+   },
+   {
+    "el": "PanacheProperties#1",
+    "top": [
+     886,
+     902
+    ]
+   },
+   {
+    "el": "M.#1",
+    "top": [
+     914,
+     930
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#2",
+    "top": [
+     914,
+     930
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#3",
+    "top": [
+     914,
+     930
+    ]
+   },
+   {
+    "el": "Panachegroup#1",
+    "top": [
+     955,
+     971
+    ]
+   },
+   {
+    "el": "M.#2",
+    "top": [
+     983,
+     999
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#4",
+    "top": [
+     983,
+     999
+    ]
+   },
+   {
+    "el": "info@panachegroup.com#5",
+    "top": [
+     983,
+     999
+    ]
+   },
+   {
+    "el": "\u00a92026.#1",
+    "top": [
+     1216,
+     1232
+    ]
+   },
+   {
+    "el": "Panachegroup.Allrightsres#1",
+    "top": [
+     1230,
+     1246
+    ]
+   },
+   {
+    "el": "PrivacypolicyPrivacypoli#1",
+    "top": [
+     1258,
+     1274
+    ]
+   },
+   {
+    "el": "Privacypolicy#1",
+    "top": [
+     1258,
+     1274
+    ]
+   },
+   {
+    "el": ",#1",
+    "top": [
+     1258,
+     1274
+    ]
+   },
+   {
+    "el": "TermsofUseTermsofUse#1",
+    "top": [
+     1258,
+     1274
+    ]
+   },
+   {
+    "el": "TermsofUse#1",
+    "top": [
+     1258,
+     1274
+    ]
+   }
+  ],
+  "diffCount": 28
+ },
+ "mobile /projects/project-j": {
+  "compared": 48,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [
+   {
+    "el": "Viewgallery#1",
+    "top": [
+     3721,
+     3737
+    ]
+   },
+   {
+    "el": "Q32026#1",
+    "x": [
+     59,
+     14
+    ],
+    "top": [
+     7632,
+     7648
+    ]
+   },
+   {
+    "el": "Theplotisreadyforconstru#1",
+    "x": [
+     59,
+     14
+    ],
+    "top": [
+     7778,
+     7794
+    ]
+   },
+   {
+    "el": "TheDen#1",
+    "w": [
+     74,
+     70
+    ]
+   }
+  ],
+  "diffCount": 4
+ },
+ "mobile /projects/project-s": {
+  "compared": 48,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [
+   {
+    "el": "Viewgallery#1",
+    "top": [
+     3697,
+     3713
+    ]
+   },
+   {
+    "el": "Q32026#1",
+    "x": [
+     59,
+     14
+    ],
+    "top": [
+     7607,
+     7623
+    ]
+   },
+   {
+    "el": "Theplotisreadyforconstru#1",
+    "x": [
+     59,
+     14
+    ],
+    "top": [
+     7753,
+     7769
+    ]
+   },
+   {
+    "el": "ProjectJ#1",
+    "w": [
+     70,
+     66
+    ]
+   }
+  ],
+  "diffCount": 4
+ },
+ "mobile /projects/the-den": {
+  "compared": 29,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [
+   {
+    "el": "Viewgallery#1",
+    "top": [
+     2959,
+     2975
+    ]
+   },
+   {
+    "el": "ProjectS#1",
+    "w": [
+     74,
+     70
+    ]
+   }
+  ],
+  "diffCount": 2
+ },
+ "mobile /projects/project-g": {
+  "compared": 12,
+  "onlyOriginal": [],
+  "onlyLocal": [],
+  "diffs": [
+   {
+    "el": "ProjectS#1",
+    "w": [
+     74,
+     70
+    ]
+   }
+  ],
+  "diffCount": 1
+ }
+}

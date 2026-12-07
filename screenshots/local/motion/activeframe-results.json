@@ -1,0 +1,26 @@
+[
+  {
+    "test": "original AF canvas 0 advances with scroll",
+    "frames": [
+      14,
+      61
+    ],
+    "status": "pass"
+  },
+  {
+    "test": "original AF canvas 1 advances with scroll",
+    "frames": [
+      14,
+      61
+    ],
+    "status": "pass"
+  },
+  {
+    "test": "mobile tears down frame decoders and retains original CSS-selected project imagery",
+    "status": "pass"
+  },
+  {
+    "test": "reduced motion has no frame scrubbing",
+    "status": "pass"
+  }
+]

@@ -48,7 +48,7 @@ def page_slugs(man):
 def asset_report(man, caps):
     A = man["assets"]
     S = man["summary"]
-    L = ["# Lenval — Asset Report", "",
+    L = ["# Rekha Interiors — Asset Report", "",
          f"Generated: {man['generatedAt']}. Viewports: desktop 1440×1000, mobile 390×844. "
          f"Every route in `research/pages.json` was loaded at both widths, scrolled to the bottom to trigger lazy "
          f"loading, and its network responses, DOM attributes, computed backgrounds and CSS `url()` references were recorded.", "",
@@ -260,7 +260,7 @@ def classify_wheel(series):
 
 
 def interaction_report(man, caps):
-    L = ["# Lenval — Interaction Report", "",
+    L = ["# Rekha Interiors — Interaction Report", "",
          f"Generated: {man['generatedAt']}. Source: live DOM after full scroll, computed styles, five scroll "
          "samples per route, an 8-step mouse-wheel test, and captured HTML.", "",
          "## Interactive component inventory", ""]
@@ -450,7 +450,7 @@ def interaction_report(man, caps):
 
 
 def animation_report(man, caps):
-    L = ["# Lenval — Animation Report", "",
+    L = ["# Rekha Interiors — Animation Report", "",
          f"Generated: {man['generatedAt']}. Source: computed styles on the live DOM, scroll samples, "
          "captured HTML (`research/raw/html/`) and stylesheet statistics (`research/assets.json` → `cssStats`).", "",
          "## Runtime libraries", ""]

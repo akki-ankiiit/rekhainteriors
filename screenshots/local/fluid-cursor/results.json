@@ -1,0 +1,364 @@
+[
+  {
+    "test": "desktop route /: one canvas/context, shaders, dye and layering",
+    "status": "pass",
+    "detail": {
+      "pixels": {
+        "sum": 998637,
+        "peak": 65,
+        "active": 137124,
+        "width": 1440,
+        "height": 900
+      },
+      "css": {
+        "blend": "screen",
+        "opacity": "0.25",
+        "pointer": "none",
+        "z": "12000"
+      }
+    }
+  },
+  {
+    "test": "desktop route /about: one canvas/context, shaders, dye and layering",
+    "status": "pass",
+    "detail": {
+      "pixels": {
+        "sum": 998637,
+        "peak": 65,
+        "active": 137124,
+        "width": 1440,
+        "height": 900
+      },
+      "css": {
+        "blend": "screen",
+        "opacity": "0.25",
+        "pointer": "none",
+        "z": "12000"
+      }
+    }
+  },
+  {
+    "test": "desktop route /projects: one canvas/context, shaders, dye and layering",
+    "status": "pass",
+    "detail": {
+      "pixels": {
+        "sum": 998637,
+        "peak": 65,
+        "active": 137124,
+        "width": 1440,
+        "height": 900
+      },
+      "css": {
+        "blend": "screen",
+        "opacity": "0.25",
+        "pointer": "none",
+        "z": "12000"
+      }
+    }
+  },
+  {
+    "test": "desktop route /contact: one canvas/context, shaders, dye and layering",
+    "status": "pass",
+    "detail": {
+      "pixels": {
+        "sum": 998637,
+        "peak": 65,
+        "active": 137124,
+        "width": 1440,
+        "height": 900
+      },
+      "css": {
+        "blend": "screen",
+        "opacity": "0.25",
+        "pointer": "none",
+        "z": "12000"
+      }
+    }
+  },
+  {
+    "test": "desktop route /projects/project-j: one canvas/context, shaders, dye and layering",
+    "status": "pass",
+    "detail": {
+      "pixels": {
+        "sum": 998637,
+        "peak": 65,
+        "active": 137124,
+        "width": 1440,
+        "height": 900
+      },
+      "css": {
+        "blend": "screen",
+        "opacity": "0.25",
+        "pointer": "none",
+        "z": "12000"
+      }
+    }
+  },
+  {
+    "test": "desktop route /projects/project-s: one canvas/context, shaders, dye and layering",
+    "status": "pass",
+    "detail": {
+      "pixels": {
+        "sum": 998637,
+        "peak": 65,
+        "active": 137124,
+        "width": 1440,
+        "height": 900
+      },
+      "css": {
+        "blend": "screen",
+        "opacity": "0.25",
+        "pointer": "none",
+        "z": "12000"
+      }
+    }
+  },
+  {
+    "test": "desktop route /projects/the-den: one canvas/context, shaders, dye and layering",
+    "status": "pass",
+    "detail": {
+      "pixels": {
+        "sum": 998637,
+        "peak": 65,
+        "active": 137124,
+        "width": 1440,
+        "height": 900
+      },
+      "css": {
+        "blend": "screen",
+        "opacity": "0.25",
+        "pointer": "none",
+        "z": "12000"
+      }
+    }
+  },
+  {
+    "test": "desktop route /projects/project-g: one canvas/context, shaders, dye and layering",
+    "status": "pass",
+    "detail": {
+      "pixels": {
+        "sum": 998637,
+        "peak": 65,
+        "active": 137124,
+        "width": 1440,
+        "height": 900
+      },
+      "css": {
+        "blend": "screen",
+        "opacity": "0.25",
+        "pointer": "none",
+        "z": "12000"
+      }
+    }
+  },
+  {
+    "test": "compiled shader equations match live-original captures",
+    "status": "pass",
+    "detail": {
+      "uniqueMatchingShaders": 8,
+      "vertex": 1,
+      "fragment": 7
+    }
+  },
+  {
+    "test": "local slow/fast/reversal/decay comparison captures",
+    "status": "pass",
+    "detail": {
+      "slow": {
+        "sum": 5128667,
+        "peak": 255,
+        "active": 147968,
+        "width": 1440,
+        "height": 900
+      },
+      "fast": {
+        "sum": 7730765,
+        "peak": 255,
+        "active": 340784,
+        "width": 1440,
+        "height": 900
+      },
+      "reverse": {
+        "sum": 8775109,
+        "peak": 255,
+        "active": 412002,
+        "width": 1440,
+        "height": 900
+      },
+      "after1200": {
+        "sum": 1422983,
+        "peak": 255,
+        "active": 151890,
+        "width": 1440,
+        "height": 900
+      }
+    }
+  },
+  {
+    "test": "original footer SVG mask is loaded and positioned",
+    "status": "pass",
+    "detail": [
+      0.004991319444444444,
+      0.40036458333333336,
+      0.9900173611111112,
+      0.2772048611111111
+    ]
+  },
+  {
+    "test": "buttons, image hover, scroll and client route transition",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "no idle or hidden-page GPU passes; visibility resume",
+    "status": "pass",
+    "detail": {
+      "idleAndHiddenDraws": 0
+    }
+  },
+  {
+    "test": "WebGL context loss/restoration resumes on same canvas",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "runtime reduced-motion disables/re-enables without duplicates",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "desktop console has no shader/runtime errors",
+    "status": "pass",
+    "detail": {
+      "errors": []
+    }
+  },
+  {
+    "test": "mobile route /: no WebGL allocation or touch interception",
+    "status": "pass",
+    "detail": {
+      "contexts": 0,
+      "draws": 0
+    }
+  },
+  {
+    "test": "mobile route /about: no WebGL allocation or touch interception",
+    "status": "pass",
+    "detail": {
+      "contexts": 0,
+      "draws": 0
+    }
+  },
+  {
+    "test": "mobile route /projects: no WebGL allocation or touch interception",
+    "status": "pass",
+    "detail": {
+      "contexts": 0,
+      "draws": 0
+    }
+  },
+  {
+    "test": "mobile route /contact: no WebGL allocation or touch interception",
+    "status": "pass",
+    "detail": {
+      "contexts": 0,
+      "draws": 0
+    }
+  },
+  {
+    "test": "mobile route /projects/project-j: no WebGL allocation or touch interception",
+    "status": "pass",
+    "detail": {
+      "contexts": 0,
+      "draws": 0
+    }
+  },
+  {
+    "test": "mobile route /projects/project-s: no WebGL allocation or touch interception",
+    "status": "pass",
+    "detail": {
+      "contexts": 0,
+      "draws": 0
+    }
+  },
+  {
+    "test": "mobile route /projects/the-den: no WebGL allocation or touch interception",
+    "status": "pass",
+    "detail": {
+      "contexts": 0,
+      "draws": 0
+    }
+  },
+  {
+    "test": "mobile route /projects/project-g: no WebGL allocation or touch interception",
+    "status": "pass",
+    "detail": {
+      "contexts": 0,
+      "draws": 0
+    }
+  },
+  {
+    "test": "React StrictMode mount/unmount/remount removes listeners and rAF",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "DPR 3 display is capped to DPR 2 backing resolution",
+    "status": "pass",
+    "detail": {
+      "width": 2880,
+      "height": 1800
+    }
+  },
+  {
+    "test": "initial reduced-motion desktop allocates no WebGL context",
+    "status": "pass",
+    "detail": {
+      "contexts": 0
+    }
+  },
+  {
+    "test": "unsupported WebGL fails hidden without blocking normal input",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "fine-pointer narrow-to-wide resize remeasures footer mask on same canvas",
+    "status": "pass",
+    "detail": null
+  },
+  {
+    "test": "reference same slow/fast/reversal/decay captures",
+    "status": "pass",
+    "detail": {
+      "slow": {
+        "sum": 5078797,
+        "peak": 255,
+        "active": 147222,
+        "width": 1440,
+        "height": 900
+      },
+      "fast": {
+        "sum": 7666274,
+        "peak": 255,
+        "active": 339127,
+        "width": 1440,
+        "height": 900
+      },
+      "reverse": {
+        "sum": 8640157,
+        "peak": 255,
+        "active": 408554,
+        "width": 1440,
+        "height": 900
+      },
+      "after1200": {
+        "sum": 1338298,
+        "peak": 255,
+        "active": 112715,
+        "width": 1440,
+        "height": 900
+      }
+    }
+  }
+]

@@ -1,4 +1,4 @@
-# Lenval — Animation Report
+# Panache — Animation Report
 
 Generated: 2026-11-10T17:59:18+00:00. Source: computed styles on the live DOM, scroll samples, captured HTML (`research/raw/html/`) and stylesheet statistics (`research/assets.json` → `cssStats`).
 
@@ -6,7 +6,7 @@ Generated: 2026-11-10T17:59:18+00:00. Source: computed styles on the live DOM, s
 
 | Script | Library guess (from URL) | Version in URL |
 |---|---|---|
-| `https://assets.lenvalproperties.com/ActiveFrame.js` | unidentified | - |
+| `https://assets.panacheproperties.com/ActiveFrame.js` | unidentified | - |
 | `https://assets.slater.app/slater/19858/59707.js?v=1.0` | unidentified | - |
 | `https://cdn.jsdelivr.net/npm/gsap@3.15/dist/CustomEase.min.js` | GSAP | 3.15 |
 | `https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Flip.min.js` | GSAP | 3.15 |
@@ -80,7 +80,7 @@ Cursor values:
 
 | Stylesheet | Bytes | @keyframes | prefers-reduced-motion | scroll/view timelines | will-change | :hover rules |
 |---|---|---|---|---|---|---|
-| `lenvalproperties.webflow.shared.25fe0f737.min.css` | 130315 | 1 | 0 | 0 | 0 | 5 |
+| `panacheproperties.webflow.shared.25fe0f737.min.css` | 130315 | 1 | 0 | 0 | 0 | 5 |
 | `lenis.css` | 513 | 0 | 0 | 0 | 0 | 0 |
 
 ### @keyframes
